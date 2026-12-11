@@ -1,0 +1,12 @@
+{
+  "name": "longtail-agent-01",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/main.js",
+    "scan": "node --env-file-if-exists=.env src/main.js --once",
+    "test": "node --test"
+  }
+}
