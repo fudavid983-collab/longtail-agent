@@ -17,6 +17,12 @@ function link(text, url) {
   return anchor
 }
 
+function timestamp(iso) {
+  const time = node('time', '', new Date(iso).toISOString().replace('T', ' ').replace('Z', ' UTC'))
+  time.dateTime = iso
+  return time
+}
+
 function total(label, value) {
   const block = node('div', 'total')
   block.append(node('span', '', label), node('strong', '', value))
@@ -31,7 +37,7 @@ function evidence(signal) {
     const row = node('div', 'evidence-row')
     const value = typeof item.value === 'number' ? format.format(item.value) : item.value
     const details = node('dd', '')
-    details.append(node('strong', '', value), node('time', '', displayTime(item.observedAt)),
+    details.append(node('strong', '', value), timestamp(item.observedAt),
       node('code', '', item.endpoint + ' · ' + item.pointer))
     row.append(node('dt', '', item.label), details)
     list.append(row)
@@ -56,16 +62,19 @@ function finding(pool, mock, open) {
 
   const body = node('div', 'finding-body')
   const slot = pool.chain.slot === null ? '' : ' · finalized slot ' + format.format(pool.chain.slot)
-  const chain = node('p', 'chain', (mock ? 'Simulated Solana RPC' : 'Solana RPC') + ' · ' + pool.chain.status + slot)
+  const chain = node('p', 'chain', (mock ? 'Simulated Solana' : 'Solana') +
+    ' getMultipleAccounts · ' + pool.chain.status + slot)
+  chain.append(document.createTextNode(' · '), timestamp(pool.chain.observedAt))
   if (!mock) {
     chain.append(document.createTextNode(' · '),
       link('Pool explorer', 'https://www.geckoterminal.com/solana/pools/' + pool.address))
   }
   body.append(chain)
+  if (pool.chain.owner) body.append(node('p', 'chain-owner', 'Account owner ' + pool.chain.owner))
   for (const signal of pool.signals) body.append(evidence(signal))
   if (pool.checks.length) {
     const checks = node('section', 'checks')
-    checks.append(node('h4', '', 'False-positive checks'))
+    checks.append(node('h4', '', 'Self-checks and alert history'))
     const list = node('ul', '')
     for (const check of pool.checks) list.append(node('li', '', check))
     checks.append(list)
@@ -75,11 +84,16 @@ function finding(pool, mock, open) {
   return group
 }
 
+function showMode(mode) {
+  const badge = byId('mode')
+  badge.dataset.mode = mode
+  badge.textContent = mode === 'mock' ? 'MOCK · simulated market and RPC' : 'LIVE · CoinGecko and Solana RPC'
+}
+
 function render(report) {
   const mock = report.mode === 'mock'
-  byId('mode').textContent = mock ? 'Mock data · simulated market and RPC' : 'Live data · CoinGecko and Solana RPC'
+  showMode(report.mode)
   byId('attribution').textContent = report.attribution
-  byId('context').textContent = 'Volume spikes, new pools and changes in USD reserves.'
   byId('download').hidden = false
   const scans = report.findings
   const warnings = byId('warnings')
@@ -89,7 +103,7 @@ function render(report) {
   summary.replaceChildren(
     total('Pools evaluated', scans.length),
     total('Pools with alerts', scans.filter(pool => pool.score > 0).length),
-    total('Pools with withheld checks', scans.filter(pool => pool.checks.length).length),
+    total('New alerts', scans.flatMap(pool => pool.signals).length),
     total('Scan timestamp', displayTime(report.generatedAt)),
   )
   summary.hidden = false
@@ -105,12 +119,17 @@ function render(report) {
       ' when available.',
     'Volume spike (+40) · pool at least 6 hours old, latest hour ≥ ' + currency.format(l.volumeFloor) + ' and ≥ ' +
       l.volumeRatio + '× the preceding five-hour hourly average. Prior average ≥ ' + currency.format(l.priorHourFloor) +
-      ' and latest hour has ≥ ' + l.volumeTrades + ' trades.',
+      ', latest hour has ≥ ' + l.volumeTrades + ' trades, and volume is ≥ ' + l.volumeSnapshotRatio + '× the saved hour.',
     'New pool (+25) · new-pools feed, age ≤ ' + l.newAge + ' minutes, reserve ≥ ' + currency.format(l.newReserve) +
       ', ≥ ' + l.newTrades + ' trades and a finalized pool account.',
     'Liquidity change (+35) · USD reserve moves ≥ ' + l.reserveChange + '% from a ' + l.baselineMin + '–' + l.baselineMax +
-      ' minute baseline with ≥ ' + currency.format(l.newReserve) + ' of prior reserve. The move must exceed the larger ' +
+      ' minute baseline with ≥ ' + currency.format(l.liquidityReserve) + ' of prior reserve. The move must exceed the larger ' +
       'absolute token price move by ≥ ' + l.priceMargin + ' percentage points.',
+    'Price move (+25) · base token USD price moves ≥ ' + l.priceChange + '% from a ' + l.baselineMin + '–' +
+      l.baselineMax + ' minute baseline, with ≥ ' + currency.format(l.priceReserve) + ' in reserve and ≥ ' +
+      l.priceTrades + ' latest-hour trades.',
+    'Alert delivery · one alert per pool and rule while the signal persists. Cooldown is ' +
+      report.cooldownMinutes + ' minutes from the last alert.',
   ]
   rules.replaceChildren(...descriptions.map(description => node('li', '', description)))
   byId('rules').hidden = false
@@ -124,8 +143,8 @@ async function refresh() {
     const report = JSON.parse(body)
     if (response.ok) render(report)
     else {
-      byId('mode').textContent = report.mode === 'live' ? 'Live data' : 'Mock data'
-      byId('status').textContent = report.error
+      showMode(report.mode)
+      byId('status').textContent = report.error + (report.retryAt ? ' · retry at ' + displayTime(report.retryAt) : '')
     }
     rendered = body
   } catch {

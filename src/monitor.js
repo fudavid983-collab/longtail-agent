@@ -1,22 +1,9 @@
 import { ADDRESS, NEW_POOLS } from './sources.js'
+import { settings } from './config.js'
 
-export const ATTRIBUTION = 'Data by Coingecko API'
+export const ATTRIBUTION = 'Data by CoinGecko API'
 export const API_LINK = 'https://www.coingecko.com/en/api'
-export const LIMITS = {
-  reserveCeiling: 1000000,
-  capCeiling: 10000000,
-  volumeFloor: 5000,
-  volumeRatio: 3,
-  priorHourFloor: 500,
-  volumeTrades: 15,
-  newAge: 120,
-  newReserve: 15000,
-  newTrades: 10,
-  reserveChange: 30,
-  priceMargin: 10,
-  baselineMin: 5,
-  baselineMax: 90,
-}
+const { limits: defaults } = settings()
 
 const fields = {
   name: ['Pool name', 'name'],
@@ -63,7 +50,7 @@ export function normalize(feeds) {
 }
 
 function change(current, baseline) {
-  if (current === null || !(baseline > 0)) return null
+  if (current === null || current === undefined || !(baseline > 0)) return null
   const percent = (current - baseline) / baseline * 100
   return Number.isFinite(percent) ? percent : null
 }
@@ -72,7 +59,7 @@ function round(value) {
   return new Intl.NumberFormat('en-US', { maximumFractionDigits: 1 }).format(value)
 }
 
-export function evaluate(pool, previous, chain) {
+export function evaluate(pool, previous, chain, limits) {
   const { metrics } = pool
   const { reserve, h1, h6, buys, sells, created, basePrice, quotePrice } =
     Object.fromEntries(Object.entries(metrics).map(([name, source]) => [name, source.value]))
@@ -81,51 +68,83 @@ export function evaluate(pool, previous, chain) {
   const trades = buys === null || sells === null ? null : buys + sells
   const signals = []
   const checks = []
+  const uncertain = []
+  function withhold(type, reason, incomplete = false) {
+    checks.push(type + ' withheld · ' + reason)
+    if (incomplete) uncertain.push(type)
+  }
 
+  const prior = previous?.metrics
+  const elapsed = (observed - Date.parse(previous?.observedAt)) / 60000
+  const window = limits.baselineMin + '–' + limits.baselineMax + ' minutes old'
   const priorHourly = h6 === null || h1 === null ? null : (h6 - h1) / 5
-  if (h1 >= LIMITS.volumeFloor) {
-    if (age < 360 || !Number.isFinite(age) || priorHourly === null || priorHourly < LIMITS.priorHourFloor) {
-      checks.push('Volume spike withheld · insufficient prior trading history or inconsistent volume windows.')
-    } else if (h1 / priorHourly >= LIMITS.volumeRatio) {
-      if (trades >= LIMITS.volumeTrades) {
+  if (h1 === null) {
+    withhold('Volume spike', 'latest one-hour volume is missing.', true)
+  } else if (h1 >= limits.volumeFloor) {
+    if (!Number.isFinite(age) || age < 360) {
+      withhold('Volume spike', 'a valid creation time and at least six hours of pool history are required.', !Number.isFinite(age))
+    } else if (priorHourly === null || priorHourly < limits.priorHourFloor) {
+      withhold('Volume spike', 'inconsistent or missing volume windows, or the earlier hourly average is below $' +
+        round(limits.priorHourFloor) + '.', priorHourly === null || priorHourly < 0)
+    } else if (h1 / priorHourly >= limits.volumeRatio) {
+      if (trades === null || trades < limits.volumeTrades) {
+        withhold('Volume spike', 'too few reported trades (' + (trades ?? 'missing') + ', minimum ' + limits.volumeTrades + ').', trades === null)
+      } else if (prior?.h1?.value == null) {
+        withhold('Volume spike', 'waiting for a one-hour volume observation ' + window + '.', true)
+      } else if (h1 < prior.h1.value * limits.volumeSnapshotRatio) {
+        withhold('Volume spike', 'latest hour volume $' + round(h1) + ' is below ' +
+          limits.volumeSnapshotRatio + '× the saved $' + round(prior.h1.value) + ' observation.')
+      } else {
         signals.push({
           type: 'Volume spike', score: 40,
           summary: '$' + round(h1) + ' in the latest hour, ' + round(h1 / priorHourly) +
-            '× the preceding five-hour hourly average ($' + round(priorHourly) + '), across ' + trades + ' trades.',
-          evidence: [metrics.h1, metrics.h6, metrics.buys, metrics.sells, metrics.created],
+            '× the preceding five-hour hourly average ($' + round(priorHourly) + '), across ' + trades +
+            ' trades. The saved one-hour volume was $' + round(prior.h1.value) + ' ' + round(elapsed) + ' min earlier.',
+          evidence: [metrics.h1, prior.h1, metrics.h6, metrics.buys, metrics.sells, metrics.created],
         })
-      } else {
-        checks.push('Volume spike withheld · too few reported trades to corroborate the volume jump.')
       }
     }
   }
 
-  if (pool.endpoint.startsWith(NEW_POOLS) && age >= 0 && age <= LIMITS.newAge) {
-    if (reserve >= LIMITS.newReserve && trades >= LIMITS.newTrades && chain.status === 'verified') {
+  const onNewFeed = pool.endpoint.startsWith(NEW_POOLS)
+  if (onNewFeed && (!Number.isFinite(age) || age < 0)) {
+    withhold('New pool', 'the creation timestamp is missing, invalid or in the future.', true)
+  } else if (onNewFeed && age <= limits.newAge) {
+    const reasons = []
+    if (reserve < limits.newReserve) reasons.push('reserve $' + round(reserve) + ' is below $' + round(limits.newReserve))
+    if (trades === null || trades < limits.newTrades) {
+      reasons.push('latest-hour trade count ' + (trades ?? 'is missing') + ' (minimum ' + limits.newTrades + ')')
+    }
+    if (chain.status !== 'verified') reasons.push('finalized Solana account ' + chain.status)
+    if (reasons.length) {
+      withhold('New pool', reasons.join(' · ') + '.', trades === null || chain.status === 'unavailable')
+    } else {
       signals.push({
         type: 'New pool', score: 25,
         summary: 'Pool age ' + round(age) + ' min, with $' + round(reserve) + ' in reserves and ' + trades + ' trades in the latest hour.',
         evidence: [metrics.created, metrics.reserve, metrics.buys, metrics.sells],
       })
-    } else {
-      checks.push('New pool withheld · requires minimum reserves, trade count and a finalized Solana account.')
     }
-  }
+  } else if (!onNewFeed && !(age > limits.newAge)) uncertain.push('New pool')
 
-  const prior = previous?.metrics
-  const elapsed = (observed - Date.parse(previous?.observedAt)) / 60000
-  if (!prior || elapsed < LIMITS.baselineMin || elapsed > LIMITS.baselineMax) {
-    checks.push('Liquidity comparison waiting for a previous reserve observation 5–90 minutes old.')
+  if (!prior) {
+    withhold('Liquidity change', 'waiting for a previous reserve observation ' + window + '.', true)
+    withhold('Price move', 'waiting for a previous price observation ' + window + '.', true)
   } else {
     const reserveChange = change(reserve, prior.reserve.value)
-    if (reserveChange === null || prior.reserve.value < LIMITS.newReserve) {
-      checks.push('Liquidity comparison withheld · missing reserve or thin prior reserve.')
-    } else if (Math.abs(reserveChange) >= LIMITS.reserveChange) {
-      const baseMove = change(basePrice, prior.basePrice.value)
-      const quoteMove = change(quotePrice, prior.quotePrice.value)
-      if (baseMove === null || quoteMove === null ||
-          Math.abs(reserveChange) < Math.max(Math.abs(baseMove), Math.abs(quoteMove)) + LIMITS.priceMargin) {
-        checks.push('Liquidity change withheld · token repricing could explain the USD reserve move, or price inputs are missing.')
+    const baseMove = basePrice > 0 ? change(basePrice, prior.basePrice.value) : null
+    const quoteMove = quotePrice > 0 ? change(quotePrice, prior.quotePrice.value) : null
+    if (reserveChange === null) {
+      withhold('Liquidity change', 'a positive prior reserve is required.', prior.reserve.value === null)
+    } else if (Math.abs(reserveChange) >= limits.reserveChange) {
+      if (prior.reserve.value < limits.liquidityReserve) {
+        withhold('Liquidity change', 'prior reserve $' + round(prior.reserve.value) + ' is below $' + round(limits.liquidityReserve) + '.')
+      } else if (baseMove === null || quoteMove === null) {
+        withhold('Liquidity change', 'positive base and quote prices are needed to check for repricing.', true)
+      } else if (Math.abs(reserveChange) < Math.max(Math.abs(baseMove), Math.abs(quoteMove)) + limits.priceMargin) {
+        withhold('Liquidity change', 'repricing could explain the ' + round(reserveChange) + '% USD reserve move. ' +
+          'Base and quote moved ' + round(baseMove) + '% and ' + round(quoteMove) + '%. Required margin: ' +
+          limits.priceMargin + ' percentage points.')
       } else {
         signals.push({
           type: 'Liquidity change', score: 35,
@@ -136,45 +155,65 @@ export function evaluate(pool, previous, chain) {
         })
       }
     }
+    if (baseMove === null) {
+      withhold('Price move', 'positive current and prior base token USD prices are required.', true)
+    } else if (Math.abs(baseMove) >= limits.priceChange) {
+      const reasons = []
+      if (reserve < limits.priceReserve) reasons.push('reserve $' + round(reserve) + ' is below $' + round(limits.priceReserve))
+      if (trades === null || trades < limits.priceTrades) {
+        reasons.push('latest-hour trade count ' + (trades ?? 'is missing') + ' (minimum ' + limits.priceTrades + ')')
+      }
+      if (reasons.length) {
+        withhold('Price move', reasons.join(' · ') + '.', trades === null)
+      } else {
+        signals.push({
+          type: 'Price move', score: 25,
+          summary: 'Base token USD price moved ' + (baseMove > 0 ? '+' : '') + round(baseMove) + '% over ' +
+            round(elapsed) + ' min, with $' + round(reserve) + ' in reserves and ' + trades + ' latest-hour trades.',
+          evidence: [prior.basePrice, metrics.basePrice, metrics.reserve, metrics.buys, metrics.sells],
+        })
+      }
+    }
   }
-  return { ...pool, chain, signals, checks, score: signals.reduce((sum, signal) => sum + signal.score, 0) }
+  return { ...pool, chain, signals, checks, uncertain }
 }
 
-export async function monitor(source, previous, mode) {
+export async function monitor(source, snapshots, mode, limits = defaults, now = Date.now) {
   const feeds = await source.pools()
-  const warnings = feeds.flatMap(feed => feed.error ? [feed.error] : [])
-  if (feeds.every(feed => feed.error)) throw new Error(warnings.join(' | '))
+  const errors = feeds.flatMap(feed => feed.error ? [feed.error] : [])
+  if (errors.length) throw new Error(errors.join(' | '))
+  if (!feeds.length || feeds.some(feed => !Array.isArray(feed.data) || !Number.isFinite(Date.parse(feed.observedAt)))) {
+    throw new Error('Pool scan returned invalid observations.')
+  }
 
   const candidates = normalize(feeds).filter(({ metrics }) => {
     const reserve = metrics.reserve.value
     const cap = metrics.cap.value || metrics.fdv.value
-    return reserve !== null && reserve <= LIMITS.reserveCeiling && (!cap || cap <= LIMITS.capCeiling)
+    return reserve !== null && reserve <= limits.reserveCeiling && (!cap || cap <= limits.capCeiling)
   })
   const confirmation = await source.verify(candidates.map(pool => pool.address))
-  if (confirmation.error) warnings.push(confirmation.error)
+  if (confirmation.error) throw new Error(confirmation.error)
+  if (candidates.length && (confirmation.accounts?.length !== candidates.length || !Number.isSafeInteger(confirmation.slot))) {
+    throw new Error('Solana RPC returned incomplete confirmation.')
+  }
 
+  const confirmedAt = new Date(now()).toISOString()
   const findings = candidates.map((pool, index) => {
     const account = confirmation.accounts?.[index]
     const chain = {
-      status: account ? 'verified' : account === null ? 'missing' : 'unavailable',
+      status: account ? 'verified' : 'missing',
       slot: confirmation.slot ?? null,
       owner: account?.owner ?? null,
+      observedAt: mode === 'mock' ? pool.observedAt : confirmedAt,
     }
-    return evaluate(pool, previous[pool.address], chain)
-  }).sort((a, b) => b.score - a.score || a.address.localeCompare(b.address))
-
-  const generatedAt = mode === 'mock' ? feeds[0].observedAt : new Date().toISOString()
-  const cutoff = Date.parse(generatedAt) - LIMITS.baselineMax * 60000
-  const observations = Object.fromEntries(Object.entries(previous).filter(([, pool]) => Date.parse(pool.observedAt) >= cutoff))
-  for (const pool of candidates) {
-    const recorded = observations[pool.address]
-    // Retain a usable baseline when a manual restart arrives between scheduled scans.
-    if (!recorded || Date.parse(pool.observedAt) - Date.parse(recorded.observedAt) >= LIMITS.baselineMin * 60000) {
-      observations[pool.address] = pool
-    }
-  }
-  return {
-    observations,
-    report: { mode, generatedAt, warnings, findings, attribution: ATTRIBUTION, limits: LIMITS },
-  }
+    const baseline = (snapshots[pool.address] ?? []).findLast(item => {
+      const minutes = (Date.parse(pool.observedAt) - Date.parse(item.observedAt)) / 60000
+      return minutes >= limits.baselineMin && minutes <= limits.baselineMax
+    })
+    return evaluate(pool, baseline, chain, limits)
+  })
+  const generatedAt = mode === 'mock'
+    ? new Date(Math.max(...feeds.map(feed => Date.parse(feed.observedAt)))).toISOString()
+    : confirmedAt
+  return { candidates, report: { mode, generatedAt, warnings: [], findings, attribution: ATTRIBUTION, limits } }
 }

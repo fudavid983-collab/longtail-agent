@@ -1,37 +1,51 @@
-# Q11 Long Tail Sprint Report
+# Q12 Long Tail Sprint Report
 
-## Architecture
+Q12 builds on the accepted Q11 skeleton at `7b46ffb`.
 
-Node.js 24 runs the whole pipeline. The CoinGecko REST adapter requests the new-pools and trending-pools feeds on Solana. The Solana adapter checks candidate pool accounts with one finalized `getMultipleAccounts` call. The rules score volume spikes, new pools and USD reserve changes. Their outputs feed the JSON report, evidence-linked Markdown brief and lightweight dashboard. In live mode a local JSON snapshot supports reserve comparisons across polls and restarts.
+## Completed
 
-The monitoring agent uses deterministic scoring and records why a check withheld an alert. It focuses on the first page of each feed. The dashboard and downloadable brief are the alert surfaces.
+- Both modes scan on startup and poll serially at a configurable interval. Each completed scan atomically saves a rolling window of reserve, one-hour volume and price observations along with alert history. Q11 live snapshots load into the new format.
+- Alert deduplication is per pool and rule. An active episode appears once, including across restarts. A fresh episode can alert when the prior signal has cleared and its cooldown has expired.
+- A failed CoinGecko feed, Solana RPC call or snapshot write triggers capped exponential backoff. The dashboard and brief identify the last successful scan as stale during a failure and show the next retry time. A valid RPC response with a missing account is handled as a rule self-check.
+- All four rules have configurable thresholds. The fourth signal uses CoinGecko's base-token USD price across two snapshots and requires minimum trade activity and reserves. Both feeds expose the required price field. [CoinGecko new-pools schema](https://docs.coingecko.com/reference/latest-pools-network) · [CoinGecko trending-pools schema](https://docs.coingecko.com/reference/trending-pools-network)
+- Dashboard rows expand in one click to show source paths, inputs, timestamps, and finalized Solana account evidence. The brief preserves self-check reasons and both formats link the CoinGecko attribution.
 
-## Verified
+## Verification
 
-- Read the official listing, Builder Kit and market-agent recipe. The listing and kit were fetched successfully through the configured proxy. The recipe demonstrates an evidence-grounded brief and a hosted proxy for its own live demo. This project uses its own server-side REST calls. [AI Agents listing](https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data/) · [Builder Kit](https://faint-thicket-5vqq.here.now/start/index.html) · [Market-agent recipe](https://faint-thicket-5vqq.here.now/recipes/market-agent/)
-- With a blank key, the fixture evaluated six pools and raised three alerts, one per rule. The brief cited source fields and observation times. The self-checks withheld thin volume activity, reserve changes potentially driven by repricing, and a new-pool candidate whose RPC account was missing.
-- All four automated tests passed. Verified the dashboard in headless Edge at desktop and mobile widths, checked the expandable evidence and false-positive details, and verified the Markdown download. Two desktop screenshots are included in the README.
-- An independent live Solana RPC request for the wrapped SOL mint returned an account at finalized slot `480136370`. The CoinGecko REST request construction was verified with simulated responses. Authenticated CoinGecko requests and a full live monitoring run remain pending a key.
+`npm.cmd test` passed **12 of 12** on Node.js 24.16.0. Tests covered both polling modes, state commit before publication, Q11 state migration, snapshot age and recovery, per-rule deduplication, cooldown re-arming, incomplete observations, capped backoff, stale-report retention, one-shot failure, rule configuration, cited market values, and CoinGecko and Solana request construction.
 
-## Official submission checklist
+Ran the app end to end with the mock fixture and a 15-second wall-clock poll. The fixture advances its observation clock five minutes each scan.
+
+| Fixture time (UTC) | Verified result |
+| --- | --- |
+| 08:00 | HTTP report showed six pools and four alerts. The downloadable brief contained the four evidence trails and the thin-trading, repricing and missing-account checks. |
+| 08:05 | The poller committed the next scan. The browser refreshed to zero new alerts and the still-eligible new pool was marked as already alerted. |
+| 08:10 | A new process loaded the saved state and continued with zero duplicate alerts. |
+| 08:15 | The one-shot CLI resumed the same state, printed a brief and exited successfully. |
+
+Headless Edge verification covered the dashboard at 1280 pixels and expanded evidence at 390 pixels without horizontal overflow. The screenshots capture the first scan. [Mock brief](docs/mock-brief-sample.md) · [Desktop dashboard](docs/dashboard.png) · [Expanded reserve evidence](docs/evidence.png) · [Mobile price evidence](docs/mobile.png)
+
+Authenticated CoinGecko and the full live pipeline remain pending an Analyst key. Q11 previously verified an independent Solana mainnet RPC call.
+
+## After the key arrives
+
+| Step | Estimated time |
+| --- | ---: |
+| Set the Analyst key in local `.env` and run a live scan. Confirm both CoinGecko feeds, finalized RPC and visible live status. | 10–15 min |
+| Observe consecutive live scans, including a restart. Check volume and reserve baselines, cited fields and alert history. Wait for qualifying market activity if needed. | 25–45 min, plus any wait for an organic signal |
+| Publish the repository and host the demo after authorization. Configure the host to supply the server's private `.env` file and smoke-test the live URL. | 45–90 min |
+| Record and upload the demo video, prepare the build-in-public post and complete manual submission. | 75–120 min |
+
+Estimated hands-on time is **35–60 minutes** for local live verification and **2 hours 35 minutes to 4 hours 30 minutes** including the remaining publication and submission work.
+
+## Submission checklist
 
 | Item | Status |
 | --- | --- |
-| Running app or demo link | Local mock dashboard verified. Live demo verification and hosting pending. |
-| Public GitHub repository | Local Git repository prepared. Publication pending. |
-| Publicly viewable demo video, up to three minutes | Recording and upload pending. |
-| README with setup, placeholder env file, API and Solana sections, and two to four screenshots or GIFs | Complete locally with two screenshots. This is a new project. |
-| Visible data attribution | Linked credit in the dashboard and brief. |
-| Build-in-public post | Builder Kit asks for a post tagging `@coingecko_api` and `@superteam`. Pending manual posting. |
-
-## Remaining work
-
-| Task | Estimate |
-| --- | ---: |
-| Claim complimentary Analyst access using an Earn profile by **2026-12-12 23:59 UTC**. [Analyst access form](https://tally.so/r/4arjxO) | 15–30 min plus key delivery |
-| Configure the key, run consecutive live scans, and verify CoinGecko citations, the reserve baseline and RPC confirmations | 45–75 min |
-| Publish the GitHub repository and deploy the demo with the key set server-side | 45–90 min |
-| Record and upload the demo video and prepare the build-in-public post | 60–90 min |
-| Complete the manual Superteam Earn entry by **2026-12-15 23:59 UTC**. Winners are scheduled for **2026-12-22**. [AI Agents listing](https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data/) | 15–30 min |
-
-Estimated hands-on time remaining is **3–5¼ hours**, excluding key delivery. Registration, key application, publication, posting, and submission are manual.
+| Running app or demo URL | Local mock run verified. Hosted live URL pending. |
+| Public source repository | Q12 prepared in the local Git repository. Public release pending. |
+| Demo video up to three minutes | Recording and upload pending. |
+| README, env sample, CoinGecko and Solana sections, and two to four screenshots | Complete locally with three screenshots. |
+| Linked data attribution | Verified in the dashboard and downloaded brief. |
+| Build-in-public post | Pending manual posting. |
+| Contest entry | Pending manual submission. |

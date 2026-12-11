@@ -1,56 +1,42 @@
 import { createServer } from 'node:http'
-import { mkdir, readFile, rename, writeFile } from 'node:fs/promises'
-import { fixtureFeeds, fixtureSource } from './fixture.js'
+import { readFile } from 'node:fs/promises'
+import { fixtureFeeds, mockSource, reference } from './fixture.js'
 import { monitor, normalize } from './monitor.js'
 import { brief } from './brief.js'
+import { loadSettings } from './config.js'
+import { createPoller } from './poller.js'
 import { liveSource } from './sources.js'
+import { emptyState, stateStore } from './state.js'
 
-const key = process.env.COINGECKO_API_KEY?.trim()
-const mode = key ? 'live' : 'mock'
-const plan = (process.env.COINGECKO_API_PLAN || 'pro').trim()
-if (key && !['pro', 'demo'].includes(plan)) throw new Error('COINGECKO_API_PLAN must be pro or demo.')
-const port = Number(process.env.PORT || 3000)
-if (!Number.isInteger(port) || port < 1 || port > 65535) throw new Error('PORT must be 1–65535.')
-const source = key ? liveSource({
-  key, plan, rpcUrl: process.env.SOLANA_RPC_URL?.trim() || 'https://api.mainnet-beta.solana.com',
-}) : fixtureSource
-const stateDirectory = new URL('../.state/', import.meta.url)
-const stateFile = new URL('live-observations.json', stateDirectory)
-const stateTemp = new URL('live-observations.' + process.pid + '.tmp', stateDirectory)
-const interval = 5 * 60 * 1000
-
-let previous = mode === 'mock'
-  ? Object.fromEntries(normalize(fixtureFeeds(-30)).map(pool => [pool.address, pool]))
-  : {}
-if (mode === 'live') {
-  try {
-    previous = JSON.parse(await readFile(stateFile, 'utf8'))
-  } catch (error) {
-    if (error.code !== 'ENOENT') throw new Error('Could not load .state/live-observations.json.')
-  }
+const config = await loadSettings(new URL('../.env', import.meta.url))
+const { mode, host, port, limits } = config
+const once = process.argv.includes('--once')
+const live = mode === 'live' ? liveSource(config) : null
+const store = stateStore(new URL('../.state/', import.meta.url), mode)
+const seed = emptyState()
+if (mode === 'mock') {
+  const age = Math.max(limits.baselineMin, Math.min(30, limits.baselineMax))
+  seed.snapshots = Object.fromEntries(normalize(fixtureFeeds(-age)).map(pool => [pool.address, [pool]]))
 }
-
-let report
-let scanError
-async function scan() {
-  try {
-    const result = await monitor(source, previous, mode)
-    if (mode === 'live') {
-      await mkdir(stateDirectory, { recursive: true })
-      await writeFile(stateTemp, JSON.stringify(result.observations))
-      await rename(stateTemp, stateFile)
-    }
-    previous = result.observations
-    report = result.report
-    scanError = null
-  } catch (error) {
-    scanError = error.message
-    console.error('Scan failed:', scanError)
+const poller = createPoller({
+  ...config,
+  store,
+  initialState: await store.load(seed),
+  scan(state) {
+    const minutes = state.lastScanAt === null ? 0 : (Date.parse(state.lastScanAt) - reference) / 60000 + limits.baselineMin
+    return monitor(live ?? mockSource(minutes), state.snapshots, mode, limits)
+  },
+  onSuccess(report) {
+    if (!once) console.log('Scan ' + report.generatedAt + ' · ' + report.findings.length + ' pools · ' +
+      report.findings.flatMap(pool => pool.signals).length + ' alerts')
+  },
+  onFailure({ error, retryAt }) {
+    console.error('Scan failed · ' + error + (retryAt ? ' · retry at ' + retryAt : ''))
   }
-}
+})
 
-if (process.argv.includes('--once')) {
-  await scan()
+if (once) {
+  const { report } = await poller.once()
   if (report) console.log(brief(report))
   else process.exitCode = 1
 } else {
@@ -73,9 +59,12 @@ if (process.argv.includes('--once')) {
     if (request.method !== 'GET') return send(405, 'text/plain', 'Method not allowed')
     const path = request.url.split('?')[0]
     if (path === '/api/report' || path === '/brief.md') {
-      const message = scanError || 'Initial scan in progress.'
-      if (!report) return send(503, 'application/json', JSON.stringify({ mode, error: message }))
-      const latest = scanError ? { ...report, warnings: [...report.warnings, 'Latest scan failed · ' + scanError] } : report
+      const { report, error, retryAt } = poller.status()
+      if (!report) return send(503, 'application/json', JSON.stringify({ mode, error: error || 'Initial scan in progress.', retryAt }))
+      const latest = error ? {
+        ...report,
+        warnings: [...report.warnings, 'Showing the last successful scan. Latest scan failed · ' + error + ' · retry at ' + retryAt],
+      } : report
       if (path === '/brief.md') {
         response.setHeader('Content-Disposition', 'attachment; filename="longtail-brief.md"')
         return send(200, 'text/markdown', brief(latest))
@@ -92,11 +81,9 @@ if (process.argv.includes('--once')) {
       return send(500, 'text/plain', 'Dashboard asset unavailable')
     }
   })
-  const host = process.env.HOST?.trim() || '127.0.0.1'
-  server.listen(port, host, () => console.log('Longtail Monitor · ' + mode + ' · http://' + host + ':' + port))
-  async function poll() {
-    await scan()
-    if (mode === 'live') setTimeout(poll, interval)
-  }
-  void poll()
+  server.listen(port, host, () => {
+    console.log('Longtail Monitor · ' + mode + ' · http://' + host + ':' + port)
+    void poller.start()
+  })
+  server.on('close', () => poller.stop())
 }

@@ -24,6 +24,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--mint); outline
 main { padding-block: 46px 56px; }
 .intro { padding-bottom: 24px; }
 .mode { display: inline-block; margin: 0 0 12px; padding: 3px 9px; background: #1c322d; border: 1px solid #36554b; color: var(--mint); font-size: 12px; }
+.mode[data-mode="mock"] { background: #35291a; border-color: #765936; color: #ffe0a6; }
 h1 { margin: 0; font-size: clamp(37px, 7vw, 62px); line-height: 1.1; letter-spacing: -.065em; }
 .intro-row { display: flex; gap: 16px; align-items: center; justify-content: space-between; }
 .intro-row p { color: var(--muted); margin: 12px 0 0; }
@@ -55,6 +56,7 @@ summary { cursor: pointer; }
 .finding[open] .chevron { transform: rotate(180deg); }
 .finding-body { padding: 10px 16px 15px; border-top: 1px solid var(--line); }
 .chain { margin: 1px 0 12px; color: var(--muted); font-size: 13px; }
+.chain-owner { margin: -7px 0 12px; color: var(--muted); font: 11px/1.45 var(--mono); overflow-wrap: anywhere; }
 h4 { margin: 0; font-size: 15px; color: var(--mint); }
 .signal + .signal, .checks { margin-top: 16px; }
 .signal p { margin: 4px 0 9px; }
@@ -77,4 +79,5 @@ h4 { margin: 0; font-size: 15px; color: var(--mint); }
   .pool-header { grid-template-columns: minmax(0, 1fr) 66px 12px; gap: 8px; }
   .pool-title { grid-column: 1 / -1; }
   .evidence-row { display: block; }
+  .evidence-row time { display: block; margin-left: 0; }
 }

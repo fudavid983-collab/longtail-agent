@@ -1,5 +1,7 @@
 import { API_LINK } from './monitor.js'
 
+const markdown = value => String(value).replace(/[\r\n]/g, ' ').replace(/[\\`*_{}\[\]<>()#!|]/g, '\\$&')
+
 export function brief(report) {
   const mock = report.mode === 'mock'
   const lines = [
@@ -14,17 +16,18 @@ export function brief(report) {
     '',
   ]
   for (const warning of report.warnings) lines.push('- Data warning · ' + warning)
-  if (!report.findings.some(pool => pool.score)) lines.push('No alerts for the pools evaluated in this scan.')
+  if (!report.findings.some(pool => pool.score)) lines.push('No alerts for the pools evaluated in this scan.', '')
   for (const pool of report.findings.filter(item => item.score)) {
-    const name = pool.name.replace(/[\r\n]/g, ' ').replace(/[\\`*_{}\[\]<>()#!|]/g, '\\$&')
+    const name = markdown(pool.name)
     lines.push('### ' + name + ' · ' + pool.score + '/100', '', 'Solana pool `' + pool.address + '`.', '')
     if (!mock) lines.push('[GeckoTerminal pool](https://www.geckoterminal.com/solana/pools/' + pool.address + ')', '')
-    lines.push('Solana `getMultipleAccounts` · ' + pool.chain.status +
-      (pool.chain.slot === null ? '.' : ' at finalized slot ' + pool.chain.slot + '.'), '')
+    lines.push((mock ? 'Simulated Solana' : 'Solana') + ' `getMultipleAccounts` · ' + pool.chain.status +
+      ' · finalized slot ' + pool.chain.slot + ' · ' + pool.chain.observedAt +
+      (pool.chain.owner ? ' · owner `' + pool.chain.owner + '`' : ''), '')
     for (const signal of pool.signals) {
       lines.push('- **' + signal.type + ' (+' + signal.score + ')** · ' + signal.summary)
       for (const item of signal.evidence) {
-        lines.push('  - ' + item.label + ' = ' + item.value + ' · ' + item.observedAt +
+        lines.push('  - ' + item.label + ' = ' + markdown(item.value) + ' · ' + item.observedAt +
           ' · `' + item.endpoint + '` · `' + item.pointer + '`')
       }
     }
@@ -34,7 +37,7 @@ export function brief(report) {
   if (withheld.length) {
     lines.push('## Self-checks', '')
     for (const pool of withheld) {
-      for (const reason of pool.checks) lines.push('- `' + pool.address + '` · ' + reason)
+      for (const reason of pool.checks) lines.push('- ' + markdown(pool.name) + ' · `' + pool.address + '` · ' + reason)
     }
     lines.push('')
   }
