@@ -1,61 +1,73 @@
 # Longtail Monitor
 
-Longtail Monitor scans Solana DEX pools for volume spikes, new pools, liquidity changes and price moves. The dashboard and downloadable Markdown brief show the source fields behind each alert and explain why a candidate was withheld.
+Longtail Monitor helps Solana market researchers spot unusual activity in smaller DEX pools and decide what deserves a closer look. It scans for volume spikes, new pools, reserve changes and price moves. Each alert shows the numbers, source fields and observation times behind it. The dashboard also explains why candidates were withheld, including when a USD reserve change could be explained by token repricing.
 
-## Setup
+## Run the mock demo
 
-Use Node.js 24 or newer. The project has no package dependencies. Copy the example on first setup.
+Use Node.js 24 or newer. The project has zero package dependencies. From a fresh checkout in PowerShell:
 
 ```powershell
 Copy-Item .env.example .env
 npm.cmd start
 ```
 
-Open **http://127.0.0.1:3000**. A blank key uses the synthetic market and Solana fixture, which runs offline. A fresh mock state shows six pools and four alerts on the first scan. Later scans advance the fixture clock by `BASELINE_MIN_MINUTES` and use the saved observations and alert history. On shells outside Windows PowerShell, use `npm` in place of `npm.cmd`.
+Open **http://127.0.0.1:3000**. Keep `COINGECKO_API_KEY` blank in the local `.env` to use the offline fixture. The first scan with fresh mock state shows six pools and four alerts. Expand **REEF / USDC** for the reserve and price comparison and **FERN / USDC** for the price alert and liquidity self-check. Select **Download brief** to get the same scan as Markdown. All fixture market values and Solana account checks are simulated. [Sample mock brief](docs/mock-brief-sample.md)
 
-- For Analyst access, set `COINGECKO_API_KEY` in the project's local `.env` and set `COINGECKO_API_PLAN=pro`. For a Demo key, set the plan to `demo`. Restart after editing config. The key is read only from `.env`, which Git ignores. Shell variables can override the other settings.
-- Review [`.env.example`](.env.example) for polling, retry, cooldown, baseline, rule thresholds and network settings. The defaults are a five-minute poll after completion, exponential retries up to an hour and a 30-minute cooldown. Use a poll interval shorter than the maximum baseline age for cross-scan comparisons. For a faster mock demo, set `POLL_INTERVAL_SECONDS=15`.
-- Run `npm.cmd run scan` for a single scan that writes a Markdown brief to standard output and commits the same local monitoring state as the server. Run `npm.cmd test` for the automated tests.
-- To replay the first mock scan, stop the app and move `.state/mock-observations.json` to a backup location. Use one monitoring process per checkout, including one-shot commands.
+The first scan runs at startup. The default interval between scans is five minutes. To see a second mock scan sooner, stop the app, set `POLL_INTERVAL_SECONDS=15` in `.env`, and restart. Mock observation time advances five minutes per scan with the default baseline settings. To replay the first scan, stop the app and move `.state/mock-observations.json` to a backup path before restarting.
 
-### Local dashboard API
+```powershell
+npm.cmd test
+npm.cmd run scan
+```
 
-| Route | Result |
-| --- | --- |
-| `GET /api/report` | Latest successful scan as JSON, including mode, observation time, rule thresholds, findings, cited fields, Solana confirmation and self-checks. |
-| `GET /brief.md` | The same scan as a downloadable Markdown brief. See the [sample mock brief](docs/mock-brief-sample.md). |
+`scan` prints one Markdown brief and saves the resulting state. Stop the dashboard server before running it so that only one process writes state. On other shells, use `npm` in place of `npm.cmd`.
 
-Both routes return HTTP 503 until the first successful scan. If either market feed, Solana RPC or the state write fails, the poller doubles its retry delay from the normal interval, up to the configured cap. A successful scan resets the delay. After an outage starts, the previous completed scan keeps its original time and carries a warning with the next retry time. One-shot failures exit with a nonzero status.
+## Run with a CoinGecko Analyst key
 
-The monitor keeps separate mock and live state under `.state/`. Each successful scan saves observations and alert history together. Volume, reserve and price rules use the newest eligible saved observation, 5–90 minutes old by default. A continuous signal alerts once per pool and rule. A later episode can alert after the condition clears and the cooldown from the last alert expires.
+Create the ignored local `.env` from [`.env.example`](.env.example) if it does not already exist. In a private editor, fill the blank `COINGECKO_API_KEY=` entry with your Analyst key and keep `COINGECKO_API_PLAN=pro`. The server reads the key from `.env` at startup. For a CoinGecko Demo key, use `COINGECKO_API_PLAN=demo`. Restart after editing configuration. `SOLANA_RPC_URL` defaults to the Solana mainnet RPC.
+
+Run `npm.cmd start`, open the same local URL and check that the dashboard shows **LIVE** after a successful scan. Leave the server running for successive scans so pools can accumulate eligible baseline observations. The default five-minute polling interval and 5–90 minute baseline window are configurable in `.env.example`.
+
+## Architecture
+
+1. A Node.js poller fetches the two market feeds, merges rows by pool address and batches Solana account checks for the pools in scope.
+2. The rules engine compares current measurements against thresholds and, where required, the newest eligible saved observation. It records alert evidence and withheld reasons.
+3. The poller commits observations and per-pool, per-rule alert history together before publishing the report. Mock and live state live under `.state/`. A continuous signal alerts once. It can alert again after it clears and the cooldown from the last alert expires (30 minutes by default).
+4. The browser dashboard reads `GET /api/report`, and `GET /brief.md` downloads the same scan. Both return HTTP 503 until the first successful report. Feed, RPC or state-write failures trigger exponential backoff and mark any retained report as stale with a next retry time.
 
 ## How CoinGecko API is used
 
-The server requests page one of both Solana feeds and deduplicates by pool address, giving new-pools rows priority. Default watch limits are $1 million in reserves and $10 million in reported market cap or fallback FDV. Pools with unknown valuation can qualify by reserve. The server sends the key in the plan-specific CoinGecko header. [New Pools by Network](https://docs.coingecko.com/reference/latest-pools-network) · [Trending Pools by Network](https://docs.coingecko.com/reference/trending-pools-network)
+The server fetches page one of the Solana new-pools and trending-pools feeds. When a pool appears in both, the new-pools row takes priority. The watch scope defaults to at most $1 million in USD reserves and $10 million in reported market cap or fallback FDV. Pools with unknown valuation can qualify by reserve. The key is passed in the server-side CoinGecko header for the selected plan. [New pools API](https://docs.coingecko.com/reference/latest-pools-network) · [Trending pools API](https://docs.coingecko.com/reference/trending-pools-network)
 
 | Signal | Points | Default criteria |
 | --- | ---: | --- |
-| Volume spike | +40 | Pool age ≥6h, latest-hour volume ≥$5,000 and ≥3× the preceding five-hour average. That average must be ≥$500, the latest hour must have ≥15 trades, and volume must be ≥1.5× the saved one-hour reading. |
-| New pool | +25 | On the new-pools feed, age ≤120 minutes, reserve ≥$15,000, ≥10 latest-hour trades and a finalized Solana pool account. |
-| Liquidity change | +35 | Absolute USD reserve move ≥30% from a prior reserve ≥$15,000. The move must exceed the larger absolute base or quote USD price move by ≥10 percentage points. |
-| Price move | +25 | Absolute base-token USD price move ≥25% against the saved reading, current reserves ≥$15,000 and ≥15 latest-hour trades. |
+| Volume spike | +40 | At least six hours of pool history. Latest-hour volume is at least $5,000, 3× the preceding five-hour hourly average and 1.5× the saved one-hour volume. The earlier hourly average is at least $500 and the latest hour has at least 15 trades. |
+| New pool | +25 | On the new-pools feed, age at most 120 minutes, at least $15,000 in reserves and 10 latest-hour trades, and a present finalized Solana pool account. |
+| Liquidity change | +35 | Absolute USD reserve change of at least 30% from a prior reserve of at least $15,000. The change must exceed the larger absolute base-token or quote-token USD price move by at least 10 percentage points. |
+| Price move | +25 | Absolute base-token USD price change of at least 25% against the saved reading, with at least $15,000 in current reserves and 15 latest-hour trades. |
 
-Alerts carry endpoint names, response field paths, input values and timestamps. Scores are capped at 100 per pool per scan. The USD reserve check screens for repricing. Confirming a deposit or withdrawal would require transaction evidence. The dashboard and brief credit [Data by CoinGecko API](https://www.coingecko.com/en/api).
+Scores are capped at 100 per pool per scan. Alert evidence includes endpoint, response field path, value and timestamp. The reserve rule screens for repricing. Establishing a deposit or withdrawal requires transaction evidence. The dashboard and Markdown brief credit [Data by CoinGecko API](https://www.coingecko.com/en/api).
 
 ## How Solana is used
 
-The server verifies candidate pool accounts in a single `getMultipleAccounts` request at finalized commitment and records account presence, owner, context slot and observation time. A valid response with a missing account withholds the new-pool signal. Account verification establishes on-chain presence. The market measurements come from CoinGecko. `SOLANA_RPC_URL` defaults to Solana's mainnet RPC. Mock mode simulates the results and labels them in the evidence. [Solana RPC reference](https://solana.com/developers/docs/rpc/http/getmultipleaccounts)
+The server checks candidate pool accounts in a single `getMultipleAccounts` call with finalized commitment. The report includes account presence, owner, context slot and observation time. A valid response with a missing account withholds the new-pool signal. This verifies on-chain account presence, while CoinGecko supplies the market measurements. [Solana RPC reference](https://solana.com/developers/docs/rpc/http/getmultipleaccounts)
+
+## Demo links
+
+| Asset | Status |
+| --- | --- |
+| Hosted app | `[HOSTED_DEMO_URL]` · pending |
+| Public source | `[PUBLIC_GITHUB_REPO_URL]` · pending |
+| Demo video | `[DEMO_VIDEO_URL]` · pending recording and upload |
+| Build-in-public post | `[BUILD_IN_PUBLIC_POST_URL]` · pending |
+| Live screenshots | `[LIVE_SCREENSHOTS]` · pending authenticated run |
 
 ## Screenshots
 
-First mock scan with six pools and four alerts.
+The following captures show the synthetic mock fixture.
 
-![Desktop dashboard showing all four alert types](docs/dashboard.png)
+![Mock dashboard with six pools and four alerts](docs/dashboard.png)
 
-Expanded reserve comparison with both snapshots and finalized account evidence.
+![Expanded mock liquidity alert showing reserve snapshots and simulated finalized account evidence](docs/evidence.png)
 
-![Liquidity evidence on desktop](docs/evidence.png)
-
-Price evidence and the repricing self-check at a 390-pixel viewport.
-
-![Price evidence and liquidity self-check on mobile](docs/mobile.png)
+![Mobile mock dashboard showing price evidence and a withheld liquidity alert](docs/mobile.png)
