@@ -28,6 +28,10 @@ Create the ignored local `.env` from [`.env.example`](.env.example) if it does n
 
 Run `npm.cmd start`, open the same local URL and check that the dashboard shows **LIVE** after a successful scan. Leave the server running for successive scans so pools can accumulate eligible baseline observations. The default five-minute polling interval and 5–90 minute baseline window are configurable in `.env.example`.
 
+## Authenticated run evidence
+
+On December 13, 2026, five authenticated scans covered **118 distinct Solana pools** and emitted **six alerts** under the default rules. In the captured dashboard scan at `02:20:40.410 UTC`, LAURA / WBTC triggered a volume spike using a saved observation from the first scan, and RAGEPROMPT / SOL triggered a new-pool alert. Solana RPC verified all **38 pool accounts** in that scan at finalized slot `480837933`. [Live Markdown brief](evidence-q25/round-02-brief.md) · [Run report](REPORT-Q25.md)
+
 ## Architecture
 
 1. A Node.js poller fetches the two market feeds, merges rows by pool address and batches Solana account checks for the pools in scope.
@@ -60,11 +64,13 @@ The server checks candidate pool accounts in a single `getMultipleAccounts` call
 | Public source | `[PUBLIC_GITHUB_REPO_URL]` · pending |
 | Demo video | `[DEMO_VIDEO_URL]` · pending recording and upload |
 | Build-in-public post | `[BUILD_IN_PUBLIC_POST_URL]` · pending |
-| Live screenshots | `[LIVE_SCREENSHOTS]` · pending authenticated run |
+| Live screenshot | [Authenticated local dashboard](evidence-q25/dashboard-live.png) |
 
 ## Screenshots
 
-The following captures show the synthetic mock fixture.
+![Live dashboard showing 38 evaluated pools, two alerts, and saved and current volume evidence](evidence-q25/dashboard-live.png)
+
+The following three captures show the synthetic mock fixture.
 
 ![Mock dashboard with six pools and four alerts](docs/dashboard.png)
 

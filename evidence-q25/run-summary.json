@@ -1,0 +1,125 @@
+{
+  "uniquePools": 118,
+  "totalAlerts": 6,
+  "rounds": [
+    {
+      "round": 1,
+      "startedFrom": "one-shot CLI",
+      "earliestMarketObservation": "2026-12-13T02:15:24.033Z",
+      "latestMarketObservation": "2026-12-13T02:15:24.827Z",
+      "completedAt": "2026-12-13T02:15:26.739Z",
+      "pools": 38,
+      "alerts": [],
+      "baselineEligible": 0,
+      "finalizedVerified": null,
+      "finalizedSlots": [],
+      "suppressions": [],
+      "clearedAlerts": []
+    },
+    {
+      "round": 2,
+      "startedFrom": "dashboard",
+      "earliestMarketObservation": "2026-12-13T02:20:38.104Z",
+      "latestMarketObservation": "2026-12-13T02:20:39.112Z",
+      "completedAt": "2026-12-13T02:20:40.410Z",
+      "pools": 38,
+      "alerts": [
+        {
+          "pool": "LAURA / WBTC",
+          "address": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+          "type": "Volume spike"
+        },
+        {
+          "pool": "RAGEPROMPT / SOL",
+          "address": "uiyfzoBqhdmobPvRDcTK8azGgDSRMNP8HJaJ7gLfGo8",
+          "type": "New pool"
+        }
+      ],
+      "baselineEligible": 18,
+      "finalizedVerified": 38,
+      "finalizedSlots": [
+        480837933
+      ],
+      "suppressions": [],
+      "clearedAlerts": []
+    },
+    {
+      "round": 3,
+      "startedFrom": "dashboard",
+      "earliestMarketObservation": "2026-12-13T02:25:41.576Z",
+      "latestMarketObservation": "2026-12-13T02:25:42.487Z",
+      "completedAt": "2026-12-13T02:25:43.489Z",
+      "pools": 38,
+      "alerts": [
+        {
+          "pool": "Rompig / SOL",
+          "address": "4AG9vymgAGrEXsmaek1F8f7PVXTY8WTJBmBhRvw3df9c",
+          "type": "New pool"
+        },
+        {
+          "pool": "XMAS PEPE / SOL",
+          "address": "BAVPeW5CEwRbaGMgxjFEPk2gMrCVnYeTG1VnWfYefUeR",
+          "type": "New pool"
+        }
+      ],
+      "baselineEligible": 18,
+      "finalizedVerified": 38,
+      "finalizedSlots": [
+        480839350
+      ],
+      "suppressions": [],
+      "clearedAlerts": [
+        {
+          "pool": "LAURA / WBTC",
+          "address": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+          "rule": "Volume spike",
+          "lastSentAt": "2026-12-13T02:20:40.410Z"
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "startedFrom": "dashboard restart",
+      "earliestMarketObservation": "2026-12-13T02:30:54.828Z",
+      "latestMarketObservation": "2026-12-13T02:30:55.822Z",
+      "completedAt": "2026-12-13T02:30:56.797Z",
+      "pools": 38,
+      "alerts": [
+        {
+          "pool": "USOV / SOL",
+          "address": "BSDifMtH6smrx9DnX5XZAm1sAwcqPzkekUtTnh2sA7p",
+          "type": "New pool"
+        }
+      ],
+      "baselineEligible": 18,
+      "finalizedVerified": 38,
+      "finalizedSlots": [
+        480840820
+      ],
+      "suppressions": [],
+      "clearedAlerts": []
+    },
+    {
+      "round": 5,
+      "startedFrom": "dashboard restart follow-up",
+      "earliestMarketObservation": "2026-12-13T02:32:03.014Z",
+      "latestMarketObservation": "2026-12-13T02:32:03.853Z",
+      "completedAt": "2026-12-13T02:32:04.917Z",
+      "pools": 38,
+      "alerts": [
+        {
+          "pool": "QRL / SOL",
+          "address": "FuZJhgCLYftoV7UXhhvHGgXYe1bMSAcshRPDDTVTj3jz",
+          "type": "New pool"
+        }
+      ],
+      "baselineEligible": 18,
+      "finalizedVerified": 38,
+      "finalizedSlots": [
+        480841137
+      ],
+      "suppressions": [],
+      "clearedAlerts": []
+    }
+  ]
+}

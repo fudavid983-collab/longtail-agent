@@ -1,0 +1,24 @@
+
+> longtail-agent-01@0.1.0 test
+> node --test
+
+✔ mock scan scores all four signals and cites each source observation (22.8534ms)
+✔ self-checks withhold thin trade activity, repricing and missing pool accounts (1.8592ms)
+✔ RPC errors and partial REST failures abort the scan (0.7512ms)
+✔ rule thresholds affect all four signals and a saved volume baseline is required (1.5044ms)
+✔ key is accepted from local settings only and invalid timing values fail at startup (0.5026ms)
+✔ live REST routes credentials only to CoinGecko and checks finalized accounts in one batch (23.2418ms)
+✔ polling waits for scan and snapshot commit, then runs again at the configured cadence (24.3713ms)
+✔ same pool and rule dedupe across restarts and re-arm after clear plus cooldown (5.8615ms)
+✔ backoff grows and caps, retains an old report, and resets after a committed success (3.6769ms)
+✔ one-shot failure returns no report and schedules no retry (0.4209ms)
+✔ snapshot store restores Q11 data, preserves eligible reserve and volume history, and separates modes (30.6784ms)
+✔ the live scheduler commits and uses market snapshots with a mocked clock and transport (1.6013ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 174.3924

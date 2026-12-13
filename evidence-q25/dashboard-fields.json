@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-12-13T02:20:40.410Z",
+  "mode": "LIVE · CoinGecko and Solana RPC",
+  "attribution": "Data by CoinGecko API",
+  "summary": [
+    [
+      "Pools evaluated",
+      "38"
+    ],
+    [
+      "Pools with alerts",
+      "2"
+    ],
+    [
+      "New alerts",
+      "2"
+    ],
+    [
+      "Scan timestamp",
+      "2026-12-13 02:20 UTC"
+    ]
+  ],
+  "warningsHidden": true,
+  "downloadVisible": true,
+  "rowCount": 38,
+  "pool": "LAURA / WBTC",
+  "address": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+  "chain": "Solana getMultipleAccounts · verified · finalized slot 480,837,933 · 2026-12-13 02:20:40.410 UTC · Pool explorer",
+  "owner": "Account owner pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+  "firstCheck": null,
+  "firstSignal": "Volume spike · +40"
+}

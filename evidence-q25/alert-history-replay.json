@@ -1,0 +1,137 @@
+{
+  "verification": "Offline controlled replay of recorded market and RPC inputs",
+  "clockAndClear": "The replay controls elapsed time and explicitly supplies one cleared decision.",
+  "includedInLiveAlertTotals": false,
+  "capture": "round-02-report.json",
+  "capturedAt": "2026-12-13T02:20:40.410Z",
+  "pool": "LAURA / WBTC",
+  "address": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+  "chain": {
+    "status": "verified",
+    "slot": 480837933,
+    "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+    "observedAt": "2026-12-13T02:20:40.410Z"
+  },
+  "cooldownMinutes": 30,
+  "replayCalibration": null,
+  "signal": {
+    "type": "Volume spike",
+    "score": 40,
+    "summary": "$27,411.4 in the latest hour, 4.3× the preceding five-hour hourly average ($6,417.8), across 240 trades. The saved one-hour volume was $17,054.3 5.2 min earlier.",
+    "evidence": [
+      {
+        "label": "Volume, latest hour · USD",
+        "value": 27411.4365884175,
+        "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+        "pointer": "/data/11/attributes/volume_usd/h1",
+        "observedAt": "2026-12-13T02:20:39.112Z",
+        "poolId": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+      },
+      {
+        "label": "Volume, latest hour · USD",
+        "value": 17054.3237390634,
+        "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+        "pointer": "/data/11/attributes/volume_usd/h1",
+        "observedAt": "2026-12-13T02:15:24.827Z",
+        "poolId": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+      },
+      {
+        "label": "Volume, six hours · USD",
+        "value": 59500.2262553845,
+        "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+        "pointer": "/data/11/attributes/volume_usd/h6",
+        "observedAt": "2026-12-13T02:20:39.112Z",
+        "poolId": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+      },
+      {
+        "label": "Buys, latest hour",
+        "value": 160,
+        "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+        "pointer": "/data/11/attributes/transactions/h1/buys",
+        "observedAt": "2026-12-13T02:20:39.112Z",
+        "poolId": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+      },
+      {
+        "label": "Sells, latest hour",
+        "value": 80,
+        "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+        "pointer": "/data/11/attributes/transactions/h1/sells",
+        "observedAt": "2026-12-13T02:20:39.112Z",
+        "poolId": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+      },
+      {
+        "label": "Created at · UTC",
+        "value": "2026-12-05T18:30:36Z",
+        "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+        "pointer": "/data/11/attributes/pool_created_at",
+        "observedAt": "2026-12-13T02:20:39.112Z",
+        "poolId": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "label": "Initial qualifying observation",
+      "elapsedMs": 0,
+      "qualifies": true,
+      "emitted": [
+        "Volume spike"
+      ],
+      "checks": [],
+      "saved": {
+        "lastSentAt": "2026-12-13T02:20:40.410Z",
+        "active": true
+      }
+    },
+    {
+      "label": "Persistent signal after state reload",
+      "elapsedMs": 60000,
+      "qualifies": true,
+      "emitted": [],
+      "checks": [
+        "Volume spike suppressed · this episode already alerted at 2026-12-13T02:20:40.410Z."
+      ],
+      "saved": {
+        "lastSentAt": "2026-12-13T02:20:40.410Z",
+        "active": true
+      }
+    },
+    {
+      "label": "Controlled signal-clear input",
+      "elapsedMs": 120000,
+      "qualifies": false,
+      "emitted": [],
+      "checks": [],
+      "saved": {
+        "lastSentAt": "2026-12-13T02:20:40.410Z",
+        "active": false
+      }
+    },
+    {
+      "label": "Qualifying signal returns one millisecond before cooldown expiry",
+      "elapsedMs": 1799999,
+      "qualifies": true,
+      "emitted": [],
+      "checks": [
+        "Volume spike suppressed · cooldown from the alert at 2026-12-13T02:20:40.410Z is still active."
+      ],
+      "saved": {
+        "lastSentAt": "2026-12-13T02:20:40.410Z",
+        "active": false
+      }
+    },
+    {
+      "label": "Qualifying signal at cooldown expiry",
+      "elapsedMs": 1800000,
+      "qualifies": true,
+      "emitted": [
+        "Volume spike"
+      ],
+      "checks": [],
+      "saved": {
+        "lastSentAt": "2026-12-13T02:50:40.410Z",
+        "active": true
+      }
+    }
+  ]
+}

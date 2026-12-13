@@ -1,0 +1,4144 @@
+{
+  "mode": "live",
+  "generatedAt": "2026-12-13T02:32:04.917Z",
+  "warnings": [],
+  "findings": [
+    {
+      "address": "FuZJhgCLYftoV7UXhhvHGgXYe1bMSAcshRPDDTVTj3jz",
+      "name": "QRL / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "QRL / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/9/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_FuZJhgCLYftoV7UXhhvHGgXYe1bMSAcshRPDDTVTj3jz"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/9/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_FuZJhgCLYftoV7UXhhvHGgXYe1bMSAcshRPDDTVTj3jz"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/9/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_FuZJhgCLYftoV7UXhhvHGgXYe1bMSAcshRPDDTVTj3jz"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:20Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/9/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_FuZJhgCLYftoV7UXhhvHGgXYe1bMSAcshRPDDTVTj3jz"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 23718.0302,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/9/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_FuZJhgCLYftoV7UXhhvHGgXYe1bMSAcshRPDDTVTj3jz"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 976.8558682141,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/9/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_FuZJhgCLYftoV7UXhhvHGgXYe1bMSAcshRPDDTVTj3jz"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 976.8558682141,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/9/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_FuZJhgCLYftoV7UXhhvHGgXYe1bMSAcshRPDDTVTj3jz"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 52,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/9/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_FuZJhgCLYftoV7UXhhvHGgXYe1bMSAcshRPDDTVTj3jz"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 6,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/9/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_FuZJhgCLYftoV7UXhhvHGgXYe1bMSAcshRPDDTVTj3jz"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.000012506025441013207,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/9/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_FuZJhgCLYftoV7UXhhvHGgXYe1bMSAcshRPDDTVTj3jz"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.70925629179167,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/9/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_FuZJhgCLYftoV7UXhhvHGgXYe1bMSAcshRPDDTVTj3jz"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [
+        {
+          "type": "New pool",
+          "score": 25,
+          "summary": "Pool age 0.7 min, with $23,718 in reserves and 58 trades in the latest hour.",
+          "evidence": [
+            {
+              "label": "Created at · UTC",
+              "value": "2026-12-13T02:31:20Z",
+              "endpoint": "/onchain/networks/solana/new_pools?page=1",
+              "pointer": "/data/9/attributes/pool_created_at",
+              "observedAt": "2026-12-13T02:32:03.014Z",
+              "poolId": "solana_FuZJhgCLYftoV7UXhhvHGgXYe1bMSAcshRPDDTVTj3jz"
+            },
+            {
+              "label": "Reserve · USD",
+              "value": 23718.0302,
+              "endpoint": "/onchain/networks/solana/new_pools?page=1",
+              "pointer": "/data/9/attributes/reserve_in_usd",
+              "observedAt": "2026-12-13T02:32:03.014Z",
+              "poolId": "solana_FuZJhgCLYftoV7UXhhvHGgXYe1bMSAcshRPDDTVTj3jz"
+            },
+            {
+              "label": "Buys, latest hour",
+              "value": 52,
+              "endpoint": "/onchain/networks/solana/new_pools?page=1",
+              "pointer": "/data/9/attributes/transactions/h1/buys",
+              "observedAt": "2026-12-13T02:32:03.014Z",
+              "poolId": "solana_FuZJhgCLYftoV7UXhhvHGgXYe1bMSAcshRPDDTVTj3jz"
+            },
+            {
+              "label": "Sells, latest hour",
+              "value": 6,
+              "endpoint": "/onchain/networks/solana/new_pools?page=1",
+              "pointer": "/data/9/attributes/transactions/h1/sells",
+              "observedAt": "2026-12-13T02:32:03.014Z",
+              "poolId": "solana_FuZJhgCLYftoV7UXhhvHGgXYe1bMSAcshRPDDTVTj3jz"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 25
+    },
+    {
+      "address": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+      "name": "BEAT / SOL",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "BEAT / SOL",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/0/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/0/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 1437145.39425476,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/0/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-12T05:15:17Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/0/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 110304.4403,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/0/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 171697.693904515,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/0/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 1304835.89894929,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/0/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 2971,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/0/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 2777,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/0/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.001520915030219522,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/0/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.70930755318097,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/0/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [],
+      "score": 0
+    },
+    {
+      "address": "2nZMK4K1aGxeDqxKTQy736SrC3bZfGVLm3rbHUArEMn6",
+      "name": "dogbaton / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "dogbaton / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/12/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2nZMK4K1aGxeDqxKTQy736SrC3bZfGVLm3rbHUArEMn6"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/12/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2nZMK4K1aGxeDqxKTQy736SrC3bZfGVLm3rbHUArEMn6"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/12/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2nZMK4K1aGxeDqxKTQy736SrC3bZfGVLm3rbHUArEMn6"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:16Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/12/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2nZMK4K1aGxeDqxKTQy736SrC3bZfGVLm3rbHUArEMn6"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 1690.1409,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/12/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2nZMK4K1aGxeDqxKTQy736SrC3bZfGVLm3rbHUArEMn6"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 32.4657057379,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/12/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2nZMK4K1aGxeDqxKTQy736SrC3bZfGVLm3rbHUArEMn6"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 32.4657057379,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/12/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2nZMK4K1aGxeDqxKTQy736SrC3bZfGVLm3rbHUArEMn6"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 6,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/12/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2nZMK4K1aGxeDqxKTQy736SrC3bZfGVLm3rbHUArEMn6"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 2,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/12/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2nZMK4K1aGxeDqxKTQy736SrC3bZfGVLm3rbHUArEMn6"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0000021337175165289297,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/12/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2nZMK4K1aGxeDqxKTQy736SrC3bZfGVLm3rbHUArEMn6"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.67508748911093,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/12/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2nZMK4K1aGxeDqxKTQy736SrC3bZfGVLm3rbHUArEMn6"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $1,690.1 is below $15,000 · latest-hour trade count 8 (minimum 10).",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "2YBb1YzcuNWqXFtcp12VDf25gYgkg76AXEgpGUhqrrrK",
+      "name": "SHOK / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "SHOK / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/13/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2YBb1YzcuNWqXFtcp12VDf25gYgkg76AXEgpGUhqrrrK"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/13/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2YBb1YzcuNWqXFtcp12VDf25gYgkg76AXEgpGUhqrrrK"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/13/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2YBb1YzcuNWqXFtcp12VDf25gYgkg76AXEgpGUhqrrrK"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:16Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/13/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2YBb1YzcuNWqXFtcp12VDf25gYgkg76AXEgpGUhqrrrK"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 1294.1649,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/13/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2YBb1YzcuNWqXFtcp12VDf25gYgkg76AXEgpGUhqrrrK"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 17.6825507176,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/13/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2YBb1YzcuNWqXFtcp12VDf25gYgkg76AXEgpGUhqrrrK"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 17.6825507176,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/13/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2YBb1YzcuNWqXFtcp12VDf25gYgkg76AXEgpGUhqrrrK"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 2,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/13/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2YBb1YzcuNWqXFtcp12VDf25gYgkg76AXEgpGUhqrrrK"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 0,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/13/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2YBb1YzcuNWqXFtcp12VDf25gYgkg76AXEgpGUhqrrrK"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0000018138586201125575,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/13/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2YBb1YzcuNWqXFtcp12VDf25gYgkg76AXEgpGUhqrrrK"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.709003125494306,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/13/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_2YBb1YzcuNWqXFtcp12VDf25gYgkg76AXEgpGUhqrrrK"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $1,294.2 is below $15,000 · latest-hour trade count 2 (minimum 10).",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "34xaK15onj3rJHFKYt9nv8YCoiF4R8cvTVjYKvAWNm9M",
+      "name": "WEEDLEDIK / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "WEEDLEDIK / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/4/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_34xaK15onj3rJHFKYt9nv8YCoiF4R8cvTVjYKvAWNm9M"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/4/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_34xaK15onj3rJHFKYt9nv8YCoiF4R8cvTVjYKvAWNm9M"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/4/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_34xaK15onj3rJHFKYt9nv8YCoiF4R8cvTVjYKvAWNm9M"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:25Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/4/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_34xaK15onj3rJHFKYt9nv8YCoiF4R8cvTVjYKvAWNm9M"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 632.2251,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/4/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_34xaK15onj3rJHFKYt9nv8YCoiF4R8cvTVjYKvAWNm9M"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 211.4494822804,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/4/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_34xaK15onj3rJHFKYt9nv8YCoiF4R8cvTVjYKvAWNm9M"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 211.4494822804,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/4/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_34xaK15onj3rJHFKYt9nv8YCoiF4R8cvTVjYKvAWNm9M"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 17,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/4/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_34xaK15onj3rJHFKYt9nv8YCoiF4R8cvTVjYKvAWNm9M"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 19,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/4/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_34xaK15onj3rJHFKYt9nv8YCoiF4R8cvTVjYKvAWNm9M"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0000011521704079249423,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/4/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_34xaK15onj3rJHFKYt9nv8YCoiF4R8cvTVjYKvAWNm9M"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.67508438873457,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/4/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_34xaK15onj3rJHFKYt9nv8YCoiF4R8cvTVjYKvAWNm9M"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $632.2 is below $15,000.",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "3DxTh8jLBdCGubi6kgwuyLh8ysSKsyiYTbMVxA8ceLid",
+      "name": "MGOAT / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "MGOAT / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/3/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3DxTh8jLBdCGubi6kgwuyLh8ysSKsyiYTbMVxA8ceLid"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/3/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3DxTh8jLBdCGubi6kgwuyLh8ysSKsyiYTbMVxA8ceLid"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/3/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3DxTh8jLBdCGubi6kgwuyLh8ysSKsyiYTbMVxA8ceLid"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:27Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/3/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3DxTh8jLBdCGubi6kgwuyLh8ysSKsyiYTbMVxA8ceLid"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 714.3339,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/3/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3DxTh8jLBdCGubi6kgwuyLh8ysSKsyiYTbMVxA8ceLid"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 235.1906188158,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/3/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3DxTh8jLBdCGubi6kgwuyLh8ysSKsyiYTbMVxA8ceLid"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 235.1906188158,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/3/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3DxTh8jLBdCGubi6kgwuyLh8ysSKsyiYTbMVxA8ceLid"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 25,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/3/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3DxTh8jLBdCGubi6kgwuyLh8ysSKsyiYTbMVxA8ceLid"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 17,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/3/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3DxTh8jLBdCGubi6kgwuyLh8ysSKsyiYTbMVxA8ceLid"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 6.233618587235617e-7,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/3/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3DxTh8jLBdCGubi6kgwuyLh8ysSKsyiYTbMVxA8ceLid"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.70932021580046,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/3/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3DxTh8jLBdCGubi6kgwuyLh8ysSKsyiYTbMVxA8ceLid"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $714.3 is below $15,000.",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "3FLkfyTavH2RDK4VFRWtp6DomKPevPPJNKDAq6LTQxzT",
+      "name": "TACO / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "TACO / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/14/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3FLkfyTavH2RDK4VFRWtp6DomKPevPPJNKDAq6LTQxzT"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/14/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3FLkfyTavH2RDK4VFRWtp6DomKPevPPJNKDAq6LTQxzT"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/14/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3FLkfyTavH2RDK4VFRWtp6DomKPevPPJNKDAq6LTQxzT"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:16Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/14/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3FLkfyTavH2RDK4VFRWtp6DomKPevPPJNKDAq6LTQxzT"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 1434.5073,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/14/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3FLkfyTavH2RDK4VFRWtp6DomKPevPPJNKDAq6LTQxzT"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 78.4228493855,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/14/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3FLkfyTavH2RDK4VFRWtp6DomKPevPPJNKDAq6LTQxzT"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 78.4228493855,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/14/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3FLkfyTavH2RDK4VFRWtp6DomKPevPPJNKDAq6LTQxzT"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 16,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/14/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3FLkfyTavH2RDK4VFRWtp6DomKPevPPJNKDAq6LTQxzT"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 13,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/14/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3FLkfyTavH2RDK4VFRWtp6DomKPevPPJNKDAq6LTQxzT"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 2.3706562989699835e-7,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/14/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3FLkfyTavH2RDK4VFRWtp6DomKPevPPJNKDAq6LTQxzT"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.709003125494306,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/14/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3FLkfyTavH2RDK4VFRWtp6DomKPevPPJNKDAq6LTQxzT"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $1,434.5 is below $15,000.",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "3Jik13D2aJZhvFAZpCB5wsJpa5hfMUr2HXjxF7GgZ4it",
+      "name": "ArnoNegger / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "ArnoNegger / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/19/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3Jik13D2aJZhvFAZpCB5wsJpa5hfMUr2HXjxF7GgZ4it"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/19/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3Jik13D2aJZhvFAZpCB5wsJpa5hfMUr2HXjxF7GgZ4it"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/19/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3Jik13D2aJZhvFAZpCB5wsJpa5hfMUr2HXjxF7GgZ4it"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:30:54Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/19/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3Jik13D2aJZhvFAZpCB5wsJpa5hfMUr2HXjxF7GgZ4it"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 225.3942,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/19/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3Jik13D2aJZhvFAZpCB5wsJpa5hfMUr2HXjxF7GgZ4it"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 72.3517248369,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/19/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3Jik13D2aJZhvFAZpCB5wsJpa5hfMUr2HXjxF7GgZ4it"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 72.3517248369,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/19/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3Jik13D2aJZhvFAZpCB5wsJpa5hfMUr2HXjxF7GgZ4it"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 22,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/19/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3Jik13D2aJZhvFAZpCB5wsJpa5hfMUr2HXjxF7GgZ4it"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 22,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/19/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3Jik13D2aJZhvFAZpCB5wsJpa5hfMUr2HXjxF7GgZ4it"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 4.3063206709208314e-7,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/19/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3Jik13D2aJZhvFAZpCB5wsJpa5hfMUr2HXjxF7GgZ4it"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.70913807399241,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/19/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3Jik13D2aJZhvFAZpCB5wsJpa5hfMUr2HXjxF7GgZ4it"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $225.4 is below $15,000.",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+      "name": "TripleT / SOL",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "TripleT / SOL",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/16/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": 2043252.49119181,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/16/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 2043252.49119181,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/16/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-02-24T08:43:46Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/16/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 252372.8641,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/16/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 152.4788819432,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/16/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 11646.9438754496,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/16/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 6,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/16/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 10,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/16/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0020435298186795197,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/16/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.66973534974155,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/16/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [],
+      "score": 0
+    },
+    {
+      "address": "3tkSX5ALn24FTqJC44VmEpajDW2srUStGbAsjZ9CYxPD",
+      "name": "SANITY / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "SANITY / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/0/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3tkSX5ALn24FTqJC44VmEpajDW2srUStGbAsjZ9CYxPD"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/0/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3tkSX5ALn24FTqJC44VmEpajDW2srUStGbAsjZ9CYxPD"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/0/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3tkSX5ALn24FTqJC44VmEpajDW2srUStGbAsjZ9CYxPD"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:29Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/0/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3tkSX5ALn24FTqJC44VmEpajDW2srUStGbAsjZ9CYxPD"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 713.6703,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/0/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3tkSX5ALn24FTqJC44VmEpajDW2srUStGbAsjZ9CYxPD"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 568.1075406191,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/0/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3tkSX5ALn24FTqJC44VmEpajDW2srUStGbAsjZ9CYxPD"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 568.1075406191,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/0/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3tkSX5ALn24FTqJC44VmEpajDW2srUStGbAsjZ9CYxPD"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 27,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/0/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3tkSX5ALn24FTqJC44VmEpajDW2srUStGbAsjZ9CYxPD"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 31,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/0/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3tkSX5ALn24FTqJC44VmEpajDW2srUStGbAsjZ9CYxPD"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 2.512016930853995e-7,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/0/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3tkSX5ALn24FTqJC44VmEpajDW2srUStGbAsjZ9CYxPD"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.70923346235542,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/0/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_3tkSX5ALn24FTqJC44VmEpajDW2srUStGbAsjZ9CYxPD"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $713.7 is below $15,000.",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
+      "name": "TA / SOL",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "TA / SOL",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/7/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/7/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 241736.699749258,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/7/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-11T21:16:45Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/7/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 40337.3755,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/7/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 29187.7997253761,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/7/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 322990.822673825,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/7/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 426,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/7/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 282,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/7/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.00025414726833651157,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/7/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.674896032121836,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/7/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [],
+      "score": 0
+    },
+    {
+      "address": "4nJmCrTJRAPPvRBkzrG1qDsH11tepWUJaj5obYXvw84k",
+      "name": "[invalid] / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "[invalid] / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/5/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_4nJmCrTJRAPPvRBkzrG1qDsH11tepWUJaj5obYXvw84k"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/5/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_4nJmCrTJRAPPvRBkzrG1qDsH11tepWUJaj5obYXvw84k"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/5/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_4nJmCrTJRAPPvRBkzrG1qDsH11tepWUJaj5obYXvw84k"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:24Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/5/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_4nJmCrTJRAPPvRBkzrG1qDsH11tepWUJaj5obYXvw84k"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 1254.3974,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/5/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_4nJmCrTJRAPPvRBkzrG1qDsH11tepWUJaj5obYXvw84k"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 402.7976757024,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/5/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_4nJmCrTJRAPPvRBkzrG1qDsH11tepWUJaj5obYXvw84k"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 402.7976757024,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/5/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_4nJmCrTJRAPPvRBkzrG1qDsH11tepWUJaj5obYXvw84k"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 2,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/5/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_4nJmCrTJRAPPvRBkzrG1qDsH11tepWUJaj5obYXvw84k"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 3,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/5/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_4nJmCrTJRAPPvRBkzrG1qDsH11tepWUJaj5obYXvw84k"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0000015429994706695904,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/5/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_4nJmCrTJRAPPvRBkzrG1qDsH11tepWUJaj5obYXvw84k"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.67475502617888,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/5/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_4nJmCrTJRAPPvRBkzrG1qDsH11tepWUJaj5obYXvw84k"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $1,254.4 is below $15,000 · latest-hour trade count 5 (minimum 10).",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "5bgf4YeXb6TiMzTvNgRi5BzyzPxYzfEeJaNB5j3GWUwq",
+      "name": "mayhem / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "mayhem / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/11/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_5bgf4YeXb6TiMzTvNgRi5BzyzPxYzfEeJaNB5j3GWUwq"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/11/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_5bgf4YeXb6TiMzTvNgRi5BzyzPxYzfEeJaNB5j3GWUwq"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/11/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_5bgf4YeXb6TiMzTvNgRi5BzyzPxYzfEeJaNB5j3GWUwq"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:17Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/11/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_5bgf4YeXb6TiMzTvNgRi5BzyzPxYzfEeJaNB5j3GWUwq"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 2274.4672,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/11/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_5bgf4YeXb6TiMzTvNgRi5BzyzPxYzfEeJaNB5j3GWUwq"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 156.3147561056,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/11/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_5bgf4YeXb6TiMzTvNgRi5BzyzPxYzfEeJaNB5j3GWUwq"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 156.3147561056,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/11/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_5bgf4YeXb6TiMzTvNgRi5BzyzPxYzfEeJaNB5j3GWUwq"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 5,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/11/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_5bgf4YeXb6TiMzTvNgRi5BzyzPxYzfEeJaNB5j3GWUwq"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 2,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/11/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_5bgf4YeXb6TiMzTvNgRi5BzyzPxYzfEeJaNB5j3GWUwq"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0000029509065645718917,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/11/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_5bgf4YeXb6TiMzTvNgRi5BzyzPxYzfEeJaNB5j3GWUwq"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.67508748911093,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/11/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_5bgf4YeXb6TiMzTvNgRi5BzyzPxYzfEeJaNB5j3GWUwq"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $2,274.5 is below $15,000 · latest-hour trade count 7 (minimum 10).",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
+      "name": "CALYPSO / ANT",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "CALYPSO / ANT",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/1/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/1/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 1450651.53575284,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/1/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-11T20:10:12Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/1/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 127514.5834,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/1/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 52025.4127040536,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/1/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 469433.973481676,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/1/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 330,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/1/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 314,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/1/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0014798245191544298,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/1/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 120.16757923622325,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/1/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [],
+      "score": 0
+    },
+    {
+      "address": "5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC",
+      "name": "DOOD / USDC",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "DOOD / USDC",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/18/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": 8612838.7176,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/18/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 11041670.0936913,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/18/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2025-05-09T13:00:11Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/18/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 441835.7637,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/18/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 3478.0010021791,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/18/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 20014.4382196292,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/18/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 63,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/18/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 43,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/18/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0011042100919474553,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/18/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 1.002025297238599,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/18/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [],
+      "score": 0
+    },
+    {
+      "address": "5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE",
+      "name": "PONKE / SOL",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "PONKE / SOL",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/13/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": 6813406.31123559,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/13/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 6813406.31079828,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/13/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2023-12-24T04:10:28Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/13/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 822043.982,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/13/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 6434.8610359321,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/13/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 45063.2651013954,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/13/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 37,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/13/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 32,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/13/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.012296009744574694,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/13/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.53049537331323,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/13/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "675kPX9MHTjS2zt1qfr1NYHuzeLXfQM9H24wFSUt1Mp8",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [],
+      "score": 0
+    },
+    {
+      "address": "5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4",
+      "name": "CONCENTRIC / SOL",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "CONCENTRIC / SOL",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/5/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/5/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 116232.1707,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/5/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-12T21:43:37Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/5/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 23492.7292,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/5/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 60259.5837439879,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/5/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 1615599.13959094,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/5/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 1003,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/5/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 826,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/5/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.00011670654470800006,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/5/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.70932021580046,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/5/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_5YKGbzxj6pu3tvoFXi4hvNfA8hNWKhq7ruFqvsco5kh4"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "Volume spike withheld · a valid creation time and at least six hours of pool history are required."
+      ],
+      "score": 0
+    },
+    {
+      "address": "6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK",
+      "name": "FAUCAT / SOL",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "FAUCAT / SOL",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/3/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/3/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 69737.8706850353,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/3/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-12T16:03:15Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/3/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 19185.341,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/3/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 45005.395405786,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/3/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 389012.065467049,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/3/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 1913,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/3/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 1808,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/3/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.00007037275807098008,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/3/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.70930755318097,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/3/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [],
+      "score": 0
+    },
+    {
+      "address": "6wPZaffEmRtNFcpqsvRGi7eLyup1sGaGFotv7dad7kdH",
+      "name": "SXSN / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "SXSN / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/15/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_6wPZaffEmRtNFcpqsvRGi7eLyup1sGaGFotv7dad7kdH"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/15/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_6wPZaffEmRtNFcpqsvRGi7eLyup1sGaGFotv7dad7kdH"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/15/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_6wPZaffEmRtNFcpqsvRGi7eLyup1sGaGFotv7dad7kdH"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:08Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/15/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_6wPZaffEmRtNFcpqsvRGi7eLyup1sGaGFotv7dad7kdH"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 1705.6069,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/15/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_6wPZaffEmRtNFcpqsvRGi7eLyup1sGaGFotv7dad7kdH"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 56.4965778515,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/15/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_6wPZaffEmRtNFcpqsvRGi7eLyup1sGaGFotv7dad7kdH"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 56.4965778515,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/15/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_6wPZaffEmRtNFcpqsvRGi7eLyup1sGaGFotv7dad7kdH"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 6,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/15/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_6wPZaffEmRtNFcpqsvRGi7eLyup1sGaGFotv7dad7kdH"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 4,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/15/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_6wPZaffEmRtNFcpqsvRGi7eLyup1sGaGFotv7dad7kdH"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0000021600652042545663,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/15/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_6wPZaffEmRtNFcpqsvRGi7eLyup1sGaGFotv7dad7kdH"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.709280811631714,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/15/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_6wPZaffEmRtNFcpqsvRGi7eLyup1sGaGFotv7dad7kdH"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $1,705.6 is below $15,000.",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "8AjdRdyfbZFRfnFVV6rDLKw7Uhuvoz1UX9RSLjNRjvrf",
+      "name": "Fatcoin / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "Fatcoin / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/17/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8AjdRdyfbZFRfnFVV6rDLKw7Uhuvoz1UX9RSLjNRjvrf"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/17/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8AjdRdyfbZFRfnFVV6rDLKw7Uhuvoz1UX9RSLjNRjvrf"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/17/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8AjdRdyfbZFRfnFVV6rDLKw7Uhuvoz1UX9RSLjNRjvrf"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:05Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/17/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8AjdRdyfbZFRfnFVV6rDLKw7Uhuvoz1UX9RSLjNRjvrf"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 320.0252,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/17/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8AjdRdyfbZFRfnFVV6rDLKw7Uhuvoz1UX9RSLjNRjvrf"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 991.9735345481,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/17/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8AjdRdyfbZFRfnFVV6rDLKw7Uhuvoz1UX9RSLjNRjvrf"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 991.9735345481,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/17/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8AjdRdyfbZFRfnFVV6rDLKw7Uhuvoz1UX9RSLjNRjvrf"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 74,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/17/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8AjdRdyfbZFRfnFVV6rDLKw7Uhuvoz1UX9RSLjNRjvrf"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 47,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/17/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8AjdRdyfbZFRfnFVV6rDLKw7Uhuvoz1UX9RSLjNRjvrf"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 6.050687076191218e-7,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/17/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8AjdRdyfbZFRfnFVV6rDLKw7Uhuvoz1UX9RSLjNRjvrf"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.67508438873457,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/17/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8AjdRdyfbZFRfnFVV6rDLKw7Uhuvoz1UX9RSLjNRjvrf"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $320 is below $15,000.",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+      "name": "LAURA / WBTC",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "LAURA / WBTC",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/11/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": 702853.633170291,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/11/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 702853.633170291,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/11/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-05T18:30:36Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/11/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 83714.7379,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/11/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 27151.1939734856,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/11/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 59137.4243965435,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/11/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 164,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/11/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 77,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/11/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0007618399096205053,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/11/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 47984.74083899986,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/11/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "Volume spike withheld · latest hour volume $27,151.2 is below 1.5× the saved $27,027.1 observation."
+      ],
+      "score": 0
+    },
+    {
+      "address": "8XbfN9B5ECGi1BRFaKUbS8SQfzrktiepzxBFHQc6NPe7",
+      "name": "OWM / FRONTIER",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "OWM / FRONTIER",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/1/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8XbfN9B5ECGi1BRFaKUbS8SQfzrktiepzxBFHQc6NPe7"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/1/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8XbfN9B5ECGi1BRFaKUbS8SQfzrktiepzxBFHQc6NPe7"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/1/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8XbfN9B5ECGi1BRFaKUbS8SQfzrktiepzxBFHQc6NPe7"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:29Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/1/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8XbfN9B5ECGi1BRFaKUbS8SQfzrktiepzxBFHQc6NPe7"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 3124.3126,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/1/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8XbfN9B5ECGi1BRFaKUbS8SQfzrktiepzxBFHQc6NPe7"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 1753.1351655427,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/1/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8XbfN9B5ECGi1BRFaKUbS8SQfzrktiepzxBFHQc6NPe7"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 1753.1351655427,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/1/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8XbfN9B5ECGi1BRFaKUbS8SQfzrktiepzxBFHQc6NPe7"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 44,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/1/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8XbfN9B5ECGi1BRFaKUbS8SQfzrktiepzxBFHQc6NPe7"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 14,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/1/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8XbfN9B5ECGi1BRFaKUbS8SQfzrktiepzxBFHQc6NPe7"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.000004185051570030879,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/1/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8XbfN9B5ECGi1BRFaKUbS8SQfzrktiepzxBFHQc6NPe7"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 0.8422023680813054,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/1/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_8XbfN9B5ECGi1BRFaKUbS8SQfzrktiepzxBFHQc6NPe7"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "LanMV9sAd7wArD4vJFi2qDdfnVhFxYSUg6eADduJ3uj",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $3,124.3 is below $15,000.",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "9FpUGb4yPYSncSoUrAsWf53hr61QhRTfSvkmZVAX4JcQ",
+      "name": "ULTRA / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "ULTRA / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/8/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9FpUGb4yPYSncSoUrAsWf53hr61QhRTfSvkmZVAX4JcQ"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/8/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9FpUGb4yPYSncSoUrAsWf53hr61QhRTfSvkmZVAX4JcQ"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/8/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9FpUGb4yPYSncSoUrAsWf53hr61QhRTfSvkmZVAX4JcQ"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:23Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/8/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9FpUGb4yPYSncSoUrAsWf53hr61QhRTfSvkmZVAX4JcQ"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 1115.5371,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/8/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9FpUGb4yPYSncSoUrAsWf53hr61QhRTfSvkmZVAX4JcQ"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 5.0240638505,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/8/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9FpUGb4yPYSncSoUrAsWf53hr61QhRTfSvkmZVAX4JcQ"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 5.0240638505,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/8/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9FpUGb4yPYSncSoUrAsWf53hr61QhRTfSvkmZVAX4JcQ"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 3,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/8/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9FpUGb4yPYSncSoUrAsWf53hr61QhRTfSvkmZVAX4JcQ"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 4,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/8/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9FpUGb4yPYSncSoUrAsWf53hr61QhRTfSvkmZVAX4JcQ"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 9.56090420160106e-7,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/8/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9FpUGb4yPYSncSoUrAsWf53hr61QhRTfSvkmZVAX4JcQ"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.70898596844843,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/8/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9FpUGb4yPYSncSoUrAsWf53hr61QhRTfSvkmZVAX4JcQ"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $1,115.5 is below $15,000 · latest-hour trade count 7 (minimum 10).",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "9UADuyn5z7PAPmrCevqVcf1eQ75UhjRqRe3Pa9BunT7N",
+      "name": "SXSN / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "SXSN / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/6/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9UADuyn5z7PAPmrCevqVcf1eQ75UhjRqRe3Pa9BunT7N"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/6/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9UADuyn5z7PAPmrCevqVcf1eQ75UhjRqRe3Pa9BunT7N"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/6/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9UADuyn5z7PAPmrCevqVcf1eQ75UhjRqRe3Pa9BunT7N"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:23Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/6/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9UADuyn5z7PAPmrCevqVcf1eQ75UhjRqRe3Pa9BunT7N"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 231.2823,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/6/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9UADuyn5z7PAPmrCevqVcf1eQ75UhjRqRe3Pa9BunT7N"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 84.7748856617,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/6/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9UADuyn5z7PAPmrCevqVcf1eQ75UhjRqRe3Pa9BunT7N"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 84.7748856617,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/6/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9UADuyn5z7PAPmrCevqVcf1eQ75UhjRqRe3Pa9BunT7N"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 6,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/6/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9UADuyn5z7PAPmrCevqVcf1eQ75UhjRqRe3Pa9BunT7N"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 12,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/6/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9UADuyn5z7PAPmrCevqVcf1eQ75UhjRqRe3Pa9BunT7N"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 2.1602045993237e-7,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/6/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9UADuyn5z7PAPmrCevqVcf1eQ75UhjRqRe3Pa9BunT7N"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.709256291784484,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/6/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_9UADuyn5z7PAPmrCevqVcf1eQ75UhjRqRe3Pa9BunT7N"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $231.3 is below $15,000.",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "name": "Punch / SOL",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "Punch / SOL",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/2/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": 2344397.75840417,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/2/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 2344397.72920262,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/2/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-02-05T09:01:05Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/2/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 334649.5775,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/2/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 31570.6237998221,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/2/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 238066.580108037,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/2/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 193,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/2/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 115,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/2/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0023448760727038534,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/2/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.674956898766155,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/2/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [],
+      "score": 0
+    },
+    {
+      "address": "AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk",
+      "name": "ADAM / WBTC",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "ADAM / WBTC",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/15/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/15/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 155268.34378814,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/15/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-12T05:56:05Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/15/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 37536.293,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/15/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 16104.031995365,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/15/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 134548.897876094,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/15/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 122,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/15/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 155,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/15/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0001584846316610221,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/15/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 47971.65217366806,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/15/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [],
+      "score": 0
+    },
+    {
+      "address": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+      "name": "AgenC / SOL",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "AgenC / SOL",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/12/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": 1534295.81954097,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/12/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 1534295.81954097,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/12/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-05-01T00:05:27Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/12/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 145094.6452,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/12/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 3025.110155475,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/12/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 35638.5814875266,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/12/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 67,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/12/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 12,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/12/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0015322055321569444,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/12/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.70898596844843,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/12/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [],
+      "score": 0
+    },
+    {
+      "address": "BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8",
+      "name": "hacked / SOL",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "hacked / SOL",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/6/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": 385927.617807949,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/6/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 385927.617807949,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/6/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-11-25T14:04:01Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/6/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 45466.6289,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/6/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 4392.3344839607,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/6/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 55471.7024357658,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/6/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 76,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/6/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 71,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/6/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0004070723342808015,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/6/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.67475502617888,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/6/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [],
+      "score": 0
+    },
+    {
+      "address": "D5dC9XpNFh55AzwoK5sxc9NBKZFgwSvTk69nxa9aH24S",
+      "name": "[invalid] / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "[invalid] / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/18/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D5dC9XpNFh55AzwoK5sxc9NBKZFgwSvTk69nxa9aH24S"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/18/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D5dC9XpNFh55AzwoK5sxc9NBKZFgwSvTk69nxa9aH24S"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/18/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D5dC9XpNFh55AzwoK5sxc9NBKZFgwSvTk69nxa9aH24S"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:30:56Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/18/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D5dC9XpNFh55AzwoK5sxc9NBKZFgwSvTk69nxa9aH24S"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 1322.3101,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/18/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D5dC9XpNFh55AzwoK5sxc9NBKZFgwSvTk69nxa9aH24S"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 129.103066073,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/18/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D5dC9XpNFh55AzwoK5sxc9NBKZFgwSvTk69nxa9aH24S"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 129.103066073,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/18/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D5dC9XpNFh55AzwoK5sxc9NBKZFgwSvTk69nxa9aH24S"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 3,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/18/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D5dC9XpNFh55AzwoK5sxc9NBKZFgwSvTk69nxa9aH24S"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 3,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/18/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D5dC9XpNFh55AzwoK5sxc9NBKZFgwSvTk69nxa9aH24S"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0000016672680009523995,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/18/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D5dC9XpNFh55AzwoK5sxc9NBKZFgwSvTk69nxa9aH24S"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.70898596844843,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/18/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D5dC9XpNFh55AzwoK5sxc9NBKZFgwSvTk69nxa9aH24S"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $1,322.3 is below $15,000 · latest-hour trade count 6 (minimum 10).",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "D8duMX4nfZMHCN2E24MLm5SbLigGvHULcwc4gbu6yoBo",
+      "name": "MCH / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "MCH / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/2/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D8duMX4nfZMHCN2E24MLm5SbLigGvHULcwc4gbu6yoBo"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/2/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D8duMX4nfZMHCN2E24MLm5SbLigGvHULcwc4gbu6yoBo"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/2/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D8duMX4nfZMHCN2E24MLm5SbLigGvHULcwc4gbu6yoBo"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:29Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/2/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D8duMX4nfZMHCN2E24MLm5SbLigGvHULcwc4gbu6yoBo"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 1625.9923,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/2/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D8duMX4nfZMHCN2E24MLm5SbLigGvHULcwc4gbu6yoBo"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 101.6844266839,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/2/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D8duMX4nfZMHCN2E24MLm5SbLigGvHULcwc4gbu6yoBo"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 101.6844266839,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/2/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D8duMX4nfZMHCN2E24MLm5SbLigGvHULcwc4gbu6yoBo"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 9,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/2/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D8duMX4nfZMHCN2E24MLm5SbLigGvHULcwc4gbu6yoBo"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 9,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/2/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D8duMX4nfZMHCN2E24MLm5SbLigGvHULcwc4gbu6yoBo"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0000017139467028174755,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/2/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D8duMX4nfZMHCN2E24MLm5SbLigGvHULcwc4gbu6yoBo"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.70898596844843,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/2/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_D8duMX4nfZMHCN2E24MLm5SbLigGvHULcwc4gbu6yoBo"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $1,626 is below $15,000.",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
+      "name": "PENGUIN / SOL",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "PENGUIN / SOL",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/4/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": 997119.746452752,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/4/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 997119.737839497,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/4/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-01-16T19:29:12Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/4/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 172194.0493,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/4/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 25799.189663613,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/4/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 66768.5993184873,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/4/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 141,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/4/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 122,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/4/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0009969002127183505,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/4/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.674896032093926,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/4/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "Volume spike withheld · latest hour volume $25,799.2 is below 1.5× the saved $28,380.1 observation."
+      ],
+      "score": 0
+    },
+    {
+      "address": "G4RRJrwUgNUXZpJiM49vA9KeYYE8NqU8qgHT5R5MkExh",
+      "name": "ReNutt / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "ReNutt / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/10/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_G4RRJrwUgNUXZpJiM49vA9KeYYE8NqU8qgHT5R5MkExh"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/10/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_G4RRJrwUgNUXZpJiM49vA9KeYYE8NqU8qgHT5R5MkExh"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/10/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_G4RRJrwUgNUXZpJiM49vA9KeYYE8NqU8qgHT5R5MkExh"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:17Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/10/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_G4RRJrwUgNUXZpJiM49vA9KeYYE8NqU8qgHT5R5MkExh"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 1685.0125,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/10/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_G4RRJrwUgNUXZpJiM49vA9KeYYE8NqU8qgHT5R5MkExh"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 185.0486602365,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/10/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_G4RRJrwUgNUXZpJiM49vA9KeYYE8NqU8qgHT5R5MkExh"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 185.0486602365,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/10/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_G4RRJrwUgNUXZpJiM49vA9KeYYE8NqU8qgHT5R5MkExh"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 23,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/10/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_G4RRJrwUgNUXZpJiM49vA9KeYYE8NqU8qgHT5R5MkExh"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 14,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/10/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_G4RRJrwUgNUXZpJiM49vA9KeYYE8NqU8qgHT5R5MkExh"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 5.406958714857313e-7,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/10/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_G4RRJrwUgNUXZpJiM49vA9KeYYE8NqU8qgHT5R5MkExh"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.709003125494306,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/10/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_G4RRJrwUgNUXZpJiM49vA9KeYYE8NqU8qgHT5R5MkExh"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $1,685 is below $15,000.",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "name": "JOB / SOL",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "JOB / SOL",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/14/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": 1837727.54359766,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/14/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 1837700.319196,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/14/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-10-27T19:13:28Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/14/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 156237.3657,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/14/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 60724.5798252237,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/14/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 290653.638959549,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/14/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 399,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/14/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 384,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/14/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.001868206348275213,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/14/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.709003125494306,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/14/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [],
+      "score": 0
+    },
+    {
+      "address": "HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M",
+      "name": "MERKLE / SOL",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "MERKLE / SOL",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/8/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": 53493.9009300825,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/8/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 53414.7025138876,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/8/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-11T06:08:28Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/8/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 15329.4227,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/8/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 7123.5209038792,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/8/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 33112.5406798294,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/8/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 332,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/8/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 357,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/8/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.00005723972745071232,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/8/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.70925629179167,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/8/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "CPMMoo8L3F4NbTegBCKVNunggL7H1ZpdTHKxQB5qKP1C",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [],
+      "score": 0
+    },
+    {
+      "address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+      "name": "TWO / SOL",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "TWO / SOL",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/9/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": 1231608.01689567,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/9/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 1231608.01689567,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/9/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-09T12:10:13Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/9/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 94560.1748,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/9/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 35235.2986071092,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/9/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 215673.309620466,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/9/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 208,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/9/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 259,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/9/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0012884468718517002,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/9/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.709003125494306,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/9/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [],
+      "score": 0
+    },
+    {
+      "address": "Hjw2CdVTtUuvXSzQVZ1t1ks2BLc7iUnhYRv83tzhnXro",
+      "name": "Pengi / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "Pengi / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/7/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_Hjw2CdVTtUuvXSzQVZ1t1ks2BLc7iUnhYRv83tzhnXro"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/7/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_Hjw2CdVTtUuvXSzQVZ1t1ks2BLc7iUnhYRv83tzhnXro"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/7/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_Hjw2CdVTtUuvXSzQVZ1t1ks2BLc7iUnhYRv83tzhnXro"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:23Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/7/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_Hjw2CdVTtUuvXSzQVZ1t1ks2BLc7iUnhYRv83tzhnXro"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 2880.615,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/7/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_Hjw2CdVTtUuvXSzQVZ1t1ks2BLc7iUnhYRv83tzhnXro"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 2501.8256098481,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/7/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_Hjw2CdVTtUuvXSzQVZ1t1ks2BLc7iUnhYRv83tzhnXro"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 2501.8256098481,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/7/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_Hjw2CdVTtUuvXSzQVZ1t1ks2BLc7iUnhYRv83tzhnXro"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 40,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/7/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_Hjw2CdVTtUuvXSzQVZ1t1ks2BLc7iUnhYRv83tzhnXro"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 18,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/7/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_Hjw2CdVTtUuvXSzQVZ1t1ks2BLc7iUnhYRv83tzhnXro"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.000004497369798539914,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/7/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_Hjw2CdVTtUuvXSzQVZ1t1ks2BLc7iUnhYRv83tzhnXro"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.709003125494306,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/7/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_Hjw2CdVTtUuvXSzQVZ1t1ks2BLc7iUnhYRv83tzhnXro"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $2,880.6 is below $15,000.",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    },
+    {
+      "address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "name": "mihao / SOL",
+      "observedAt": "2026-12-13T02:32:03.853Z",
+      "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "mihao / SOL",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/10/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": 3246430.60047555,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/10/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": 3246430.59990521,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/10/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-10-25T16:43:15Z",
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/10/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 221822.0342,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/10/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 19040.6252510162,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/10/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 83224.8746669068,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/10/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 155,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/10/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 68,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/10/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.0034507559292107142,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/10/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.6882275661968,
+          "endpoint": "/onchain/networks/solana/trending_pools?page=1",
+          "pointer": "/data/10/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.853Z",
+          "poolId": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [],
+      "score": 0
+    },
+    {
+      "address": "VjnevkxE4FeXepCZTBNVYfCyXoJAkAotkgi5ZYQ8uGR",
+      "name": "ASHMOT / SOL",
+      "observedAt": "2026-12-13T02:32:03.014Z",
+      "endpoint": "/onchain/networks/solana/new_pools?page=1",
+      "metrics": {
+        "name": {
+          "label": "Pool name",
+          "value": "ASHMOT / SOL",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/16/attributes/name",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_VjnevkxE4FeXepCZTBNVYfCyXoJAkAotkgi5ZYQ8uGR"
+        },
+        "cap": {
+          "label": "Reported market cap · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/16/attributes/market_cap_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_VjnevkxE4FeXepCZTBNVYfCyXoJAkAotkgi5ZYQ8uGR"
+        },
+        "fdv": {
+          "label": "Fully diluted valuation · USD",
+          "value": null,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/16/attributes/fdv_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_VjnevkxE4FeXepCZTBNVYfCyXoJAkAotkgi5ZYQ8uGR"
+        },
+        "created": {
+          "label": "Created at · UTC",
+          "value": "2026-12-13T02:31:07Z",
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/16/attributes/pool_created_at",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_VjnevkxE4FeXepCZTBNVYfCyXoJAkAotkgi5ZYQ8uGR"
+        },
+        "reserve": {
+          "label": "Reserve · USD",
+          "value": 1283.7372,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/16/attributes/reserve_in_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_VjnevkxE4FeXepCZTBNVYfCyXoJAkAotkgi5ZYQ8uGR"
+        },
+        "h1": {
+          "label": "Volume, latest hour · USD",
+          "value": 2.2798718595,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/16/attributes/volume_usd/h1",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_VjnevkxE4FeXepCZTBNVYfCyXoJAkAotkgi5ZYQ8uGR"
+        },
+        "h6": {
+          "label": "Volume, six hours · USD",
+          "value": 2.2798718595,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/16/attributes/volume_usd/h6",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_VjnevkxE4FeXepCZTBNVYfCyXoJAkAotkgi5ZYQ8uGR"
+        },
+        "buys": {
+          "label": "Buys, latest hour",
+          "value": 1,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/16/attributes/transactions/h1/buys",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_VjnevkxE4FeXepCZTBNVYfCyXoJAkAotkgi5ZYQ8uGR"
+        },
+        "sells": {
+          "label": "Sells, latest hour",
+          "value": 0,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/16/attributes/transactions/h1/sells",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_VjnevkxE4FeXepCZTBNVYfCyXoJAkAotkgi5ZYQ8uGR"
+        },
+        "basePrice": {
+          "label": "Base token price · USD",
+          "value": 0.000001618635894370858,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/16/attributes/base_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_VjnevkxE4FeXepCZTBNVYfCyXoJAkAotkgi5ZYQ8uGR"
+        },
+        "quotePrice": {
+          "label": "Quote token price · USD",
+          "value": 57.70925767104523,
+          "endpoint": "/onchain/networks/solana/new_pools?page=1",
+          "pointer": "/data/16/attributes/quote_token_price_usd",
+          "observedAt": "2026-12-13T02:32:03.014Z",
+          "poolId": "solana_VjnevkxE4FeXepCZTBNVYfCyXoJAkAotkgi5ZYQ8uGR"
+        }
+      },
+      "chain": {
+        "status": "verified",
+        "slot": 480841137,
+        "owner": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+        "observedAt": "2026-12-13T02:32:04.917Z"
+      },
+      "signals": [],
+      "checks": [
+        "New pool withheld · reserve $1,283.7 is below $15,000 · latest-hour trade count 1 (minimum 10).",
+        "Liquidity change withheld · waiting for a previous reserve observation 5–90 minutes old.",
+        "Price move withheld · waiting for a previous price observation 5–90 minutes old."
+      ],
+      "score": 0
+    }
+  ],
+  "attribution": "Data by CoinGecko API",
+  "limits": {
+    "reserveCeiling": 1000000,
+    "capCeiling": 10000000,
+    "volumeFloor": 5000,
+    "volumeRatio": 3,
+    "priorHourFloor": 500,
+    "volumeTrades": 15,
+    "volumeSnapshotRatio": 1.5,
+    "newAge": 120,
+    "newReserve": 15000,
+    "newTrades": 10,
+    "reserveChange": 30,
+    "liquidityReserve": 15000,
+    "priceMargin": 10,
+    "priceChange": 25,
+    "priceReserve": 15000,
+    "priceTrades": 15,
+    "baselineMin": 5,
+    "baselineMax": 90
+  },
+  "cooldownMinutes": 30
+}

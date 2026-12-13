@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-12-13T02:14:59.422Z",
+  "httpStatus": 200,
+  "endpoint": "https://pro-api.coingecko.com/api/v3/key",
+  "planInferredFromPublishedQuota": "Analyst",
+  "planLabelCaptured": false,
+  "accountRequestsPerMinute": 500,
+  "accountMonthlyCredits": 500000,
+  "accountMonthlyCreditsRemainingAtProbe": 500000,
+  "accountMonthlyCallsAtProbe": 0,
+  "keyRequestsPerMinute": 500,
+  "keyMonthlyCredits": 500000,
+  "keyMonthlyCallsAtProbe": 0,
+  "planReference": "https://www.coingecko.com/en/api/pricing"
+}
